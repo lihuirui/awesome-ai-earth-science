@@ -806,5 +806,53 @@
     "paper_title": "EarthVerse: Benchmarking Scientific Agents Across Dynamic Earth Systems and Natural Hazards",
     "code": "https://github.com/CuiZHIQ/Earth-Verse",
     "category": "dataset"
+  },
+  {
+    "name": "DIAGNO",
+    "file": "102_DIAGNO.md",
+    "arxiv": "2611.16356",
+    "paper_title": "DIAGNO: Diagonal Spherical Neural Operators for Heterogeneous Earth Dynamics Modeling",
+    "code": "https://github.com/jingwei-sjtu/DIAGNO",
+    "category": "no"
+  },
+  {
+    "name": "TyphoonWorld",
+    "file": "103_TyphoonWorld.md",
+    "arxiv": "2611.18740",
+    "paper_title": "TyphoonWorld: A Residual Token World Model for Probabilistic Forecasting of Typhoon Imagery",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "GPROF V08",
+    "file": "104_GPROF_V08.md",
+    "arxiv": "2611.19978",
+    "paper_title": "GPROF V08: Improving Satellite Precipitation Estimates Across a Heterogeneous Constellation of Passive-Microwave Sensors",
+    "code": "https://github.com/simonpf/gprof_nn",
+    "category": "sat"
+  },
+  {
+    "name": "WeatherDreamer",
+    "file": "105_WeatherDreamer.md",
+    "arxiv": "2611.18393",
+    "paper_title": "WeatherDreamer: Learning a World Model from Multimodal Earth Observations",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "HaiRuo",
+    "file": "106_HaiRuo.md",
+    "arxiv": "2611.14136",
+    "paper_title": "HaiRuo: Forecasting Ocean Eddies as Fields and Objects with a Satellite-Altimetry Foundation Model",
+    "code": "https://github.com/xkqin/HaiRuo",
+    "category": "eo"
+  },
+  {
+    "name": "SyntheIce",
+    "file": "107_SyntheIce.md",
+    "arxiv": "2611.14728",
+    "paper_title": "SyntheIce: A Synthetic Radargram Annotation Benchmark for Englacial Layer Reconstruction",
+    "code": "https://github.com/iharp-institute/SyntheIce-Dataset",
+    "category": "dataset"
   }
 ]

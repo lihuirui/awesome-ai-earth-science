@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-14（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-17（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -61,6 +61,7 @@
 - **LUCIE-3D** (2025) [[Paper](https://arxiv.org/abs/2509.02061)] — _LUCIE-3D: A three-dimensional climate emulator for forced responses_
 - **ACE2-SOM** (2024) [[Paper](https://arxiv.org/abs/2412.04418)] [[Code](https://github.com/ai2cm/ace)] — _ACE2-SOM: Coupling an ML atmospheric emulator to a slab ocean and learning the sensitivity of climate to changed CO$_2$_
 - **LCG-SFNO** (2026) [[Paper](https://arxiv.org/abs/2611.03411)] — _Low-Rank Clebsch--Gordan Coupling for Equivariant Spherical Forecasting_
+- **DIAGNO** (2026) [[Paper](https://arxiv.org/abs/2611.16356)] [[Code](https://github.com/jingwei-sjtu/DIAGNO)] — _DIAGNO: Diagonal Spherical Neural Operators for Heterogeneous Earth Dynamics Modeling_
 
 ### Transformer
 
@@ -119,6 +120,7 @@
 - **Sonny-ENS** (2026) [[Paper](https://arxiv.org/abs/2611.01614)] — _Sonny-ENS: demystifying machine-learning ensemble weather forecasting_
 - **Hybrid ML-Analog Downscaling / 混合机器学习-类比降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.15284)] — _A hybrid machine learning-analog framework for downscaling unprecedented climate extremes_
 - **Guided Temperature Diffusion / 观测引导的全球温度扩散模拟** (2026) [[Paper](https://arxiv.org/abs/2611.10882)] — _Guiding future global temperature distributions with simulations and observations_
+- **TyphoonWorld** (2026) [[Paper](https://arxiv.org/abs/2611.18740)] — _TyphoonWorld: A Residual Token World Model for Probabilistic Forecasting of Typhoon Imagery_
 
 ---
 
@@ -140,6 +142,7 @@
 - **PARDIG** (2026) [[Paper](https://arxiv.org/abs/2611.13941)] — _PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations_
 - **Multispectral SWR Nowcasting / 多光谱地表短波辐射临近预报** (2026) [[Paper](https://arxiv.org/abs/2611.12999)] — _Direct Multispectral Satellite Nowcasting of Gridded Surface Solar Radiation_
 - **HybridCT** (2026) [[Paper](https://arxiv.org/abs/2611.16255)] — _HybridCT: ML Accelerated Tomography for Climate Relevant 3D Cloud Observations_
+- **GPROF V08** (2026) [[Paper](https://arxiv.org/abs/2611.19978)] [[Code](https://github.com/simonpf/gprof_nn)] — _GPROF V08: Improving Satellite Precipitation Estimates Across a Heterogeneous Constellation of Passive-Microwave Sensors_
 
 ---
 
@@ -171,6 +174,7 @@
 - **RainPro-8** (2025) [[Paper](https://arxiv.org/abs/2505.10271)] — _RainPro-8: An Efficient Deep Learning Model to Estimate Rainfall Probabilities Over 8 Hours_
 - **Earth-2 Medium Range / Atlas**
 - **玑衡 / Jiheng**
+- **WeatherDreamer** (2026) [[Paper](https://arxiv.org/abs/2611.18393)] — _WeatherDreamer: Learning a World Model from Multimodal Earth Observations_
 
 ---
 
@@ -187,6 +191,7 @@
 - **TerraMind** (2025) [[Paper](https://arxiv.org/abs/2504.11171)] — _TerraMind: Large-Scale Generative Multimodality for Earth Observation_
 - **SwinRDM** (2023) [[Paper](https://arxiv.org/abs/2306.03110)] — _SwinRDM: Integrate SwinRNN with Diffusion Model towards High-Resolution and High-Quality Weather Forecasting_
 - **GeoSAE** (2026) [[Paper](https://arxiv.org/abs/2611.11398)] [[Code](https://github.com/EarthyScience/geosae)] — _Decomposing Earth Embeddings with Sparse Autoencoders_
+- **HaiRuo** (2026) [[Paper](https://arxiv.org/abs/2611.14136)] [[Code](https://github.com/xkqin/HaiRuo)] — _HaiRuo: Forecasting Ocean Eddies as Fields and Objects with a Satellite-Altimetry Foundation Model_
 
 ---
 
@@ -199,6 +204,7 @@
 - **Hydro-Dataset** — 北欧水文多模态开源管线与基础模型基准 [[Paper](https://arxiv.org/abs/2611.10992)]
 - **HydroTuring** — 检验水文模型质量、能量与动量守恒的物理探针基准 [[Paper](https://arxiv.org/abs/2611.11563)] [[Code](https://github.com/Flood-Lab/HydroTuring)]
 - **EarthVerse** — 面向动态地球系统与自然灾害的科学智能体基准，含 405 项可复现任务、199 个已记录事件与 19 类灾害 [[Paper](https://arxiv.org/abs/2608.23525)] [[Code](https://github.com/CuiZHIQ/Earth-Verse)]
+- **SyntheIce** — 面向冰盖内部层重建的合成雷达图（radargram）标注基准 [[Paper](https://arxiv.org/abs/2611.14728)] [[Code](https://github.com/iharp-institute/SyntheIce-Dataset)]
 
 ---
 
