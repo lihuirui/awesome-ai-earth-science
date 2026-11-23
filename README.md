@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-17（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-23（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -32,6 +32,7 @@
 
 - **Foundation Models for Weather and Climate** — 参见各模型论文引言与 [WeatherBench 2](https://github.com/google-research/weatherbench2) 相关综述章节（持续补充独立 survey 条目）。
 - **Large Models for Time Series and Spatio-Temporal Data: A Survey and Outlook** — Jin et al. (2023) [[Paper](https://arxiv.org/abs/2310.10196)]
+- **Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather** — Messori et al. (2026) [[Paper](https://arxiv.org/abs/2611.23863)]
 
 ---
 
@@ -95,6 +96,7 @@
 - **One2N** (2026) [[Paper](https://arxiv.org/abs/2611.12249)] — _One2N: Recursive refinement breaks the resolution barrier for Earth-system AI_
 - **Rescene-ESM** (2026) [[Paper](https://arxiv.org/abs/2611.11066)] — _Rescene-ESM: an Earth system model built around a frozen AI weather model_
 - **PROLA** (2026) [[Paper](https://arxiv.org/abs/2611.11318)] — _PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling_
+- **ProtoCast** (2026) [[Paper](https://arxiv.org/abs/2611.25848)] — _Interpretable Prototype-Conditioned Adaptation for Weather Forecasting_
 
 ---
 
@@ -121,6 +123,9 @@
 - **Hybrid ML-Analog Downscaling / 混合机器学习-类比降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.15284)] — _A hybrid machine learning-analog framework for downscaling unprecedented climate extremes_
 - **Guided Temperature Diffusion / 观测引导的全球温度扩散模拟** (2026) [[Paper](https://arxiv.org/abs/2611.10882)] — _Guiding future global temperature distributions with simulations and observations_
 - **TyphoonWorld** (2026) [[Paper](https://arxiv.org/abs/2611.18740)] — _TyphoonWorld: A Residual Token World Model for Probabilistic Forecasting of Typhoon Imagery_
+- **WeatherCraft** (2026) [[Paper](https://arxiv.org/abs/2611.25570)] [[Code](https://github.com/Jinhan-Li/WeatherCraft)] — _Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens_
+- **PC-RF** (2026) [[Paper](https://arxiv.org/abs/2611.22283)] — _Towards Physics-Constrained Rectified Flow for Climate Downscaling: What Projections Can Certify?_
+- **Inference-Time Temporal Consistency / 生成式区域气候降尺度推理时序一致性** (2026) [[Paper](https://arxiv.org/abs/2611.27641)] — _Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling_
 
 ---
 
@@ -129,6 +134,7 @@
 - **NowcastNet**
 - **DGMR** (2021) [[Paper](https://arxiv.org/abs/2104.00954)] [[Code](https://github.com/openclimatefix/skillful_nowcasting)] — _Skillful Precipitation Nowcasting using Deep Generative Models of Radar_
 - **StormCast** (2024) [[Paper](https://arxiv.org/abs/2408.10958)] — _Kilometer-Scale Convection Allowing Model Emulation using Generative Diffusion Modeling_
+- **ForeSay** (2026) [[Paper](https://arxiv.org/abs/2611.20815)] — _ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting_
 
 ---
 
@@ -175,6 +181,7 @@
 - **Earth-2 Medium Range / Atlas**
 - **玑衡 / Jiheng**
 - **WeatherDreamer** (2026) [[Paper](https://arxiv.org/abs/2611.18393)] — _WeatherDreamer: Learning a World Model from Multimodal Earth Observations_
+- **AuroraChem** (2026) [[Paper](https://arxiv.org/abs/2611.24020)] — _Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model_
 
 ---
 
@@ -192,6 +199,8 @@
 - **SwinRDM** (2023) [[Paper](https://arxiv.org/abs/2306.03110)] — _SwinRDM: Integrate SwinRNN with Diffusion Model towards High-Resolution and High-Quality Weather Forecasting_
 - **GeoSAE** (2026) [[Paper](https://arxiv.org/abs/2611.11398)] [[Code](https://github.com/EarthyScience/geosae)] — _Decomposing Earth Embeddings with Sparse Autoencoders_
 - **HaiRuo** (2026) [[Paper](https://arxiv.org/abs/2611.14136)] [[Code](https://github.com/xkqin/HaiRuo)] — _HaiRuo: Forecasting Ocean Eddies as Fields and Objects with a Satellite-Altimetry Foundation Model_
+- **DARWIN** (2026) [[Paper](https://arxiv.org/abs/2611.22496)] — _DARWIN: a Geospatial Foundation Model for Marine Intelligence_
+- **SARVIA** (2026) [[Paper](https://arxiv.org/abs/2611.22273)] [[Code](https://github.com/zcablii/SARVIA)] — _SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs_
 
 ---
 
@@ -205,6 +214,7 @@
 - **HydroTuring** — 检验水文模型质量、能量与动量守恒的物理探针基准 [[Paper](https://arxiv.org/abs/2611.11563)] [[Code](https://github.com/Flood-Lab/HydroTuring)]
 - **EarthVerse** — 面向动态地球系统与自然灾害的科学智能体基准，含 405 项可复现任务、199 个已记录事件与 19 类灾害 [[Paper](https://arxiv.org/abs/2608.23525)] [[Code](https://github.com/CuiZHIQ/Earth-Verse)]
 - **SyntheIce** — 面向冰盖内部层重建的合成雷达图（radargram）标注基准 [[Paper](https://arxiv.org/abs/2611.14728)] [[Code](https://github.com/iharp-institute/SyntheIce-Dataset)]
+- **SeasonRainBench** — 全球季节性降水（seasonal precipitation）预报基准 [[Paper](https://arxiv.org/abs/2611.22281)]
 
 ---
 
@@ -220,6 +230,7 @@
 - **TorchGeo** — 地理空间数据集与预训练模型工具库 [[Code](https://github.com/torchgeo/torchgeo)]
 - **PhysXAI** (2026) [[Paper](https://arxiv.org/abs/2611.15053)] — _PhysXAI: A Theoretical Framework for Diagnosing Physical Hallucinations in Weather Foundation Models_
 - **AI-NWP FP16 Inference / 半精度推理** (2026) [[Paper](https://arxiv.org/abs/2611.09573)] [[Code](https://github.com/sieste/ai-nwp-fp16)] — _Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost_
+- **Climate-Adaptive Weather FM / 天气基础模型在线气候适配** (2026) [[Paper](https://arxiv.org/abs/2611.27605)] — _Adapting AI Weather Foundation Models to a Changing Climate_
 
 ---
 

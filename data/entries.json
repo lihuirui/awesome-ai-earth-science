@@ -854,5 +854,85 @@
     "paper_title": "SyntheIce: A Synthetic Radargram Annotation Benchmark for Englacial Layer Reconstruction",
     "code": "https://github.com/iharp-institute/SyntheIce-Dataset",
     "category": "dataset"
+  },
+  {
+    "name": "WeatherCraft",
+    "file": "108_WeatherCraft.md",
+    "arxiv": "2611.25570",
+    "paper_title": "Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens",
+    "code": "https://github.com/Jinhan-Li/WeatherCraft",
+    "category": "prob"
+  },
+  {
+    "name": "ProtoCast",
+    "file": "109_ProtoCast.md",
+    "arxiv": "2611.25848",
+    "paper_title": "Interpretable Prototype-Conditioned Adaptation for Weather Forecasting",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "AuroraChem",
+    "file": "110_AuroraChem.md",
+    "arxiv": "2611.24020",
+    "paper_title": "Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "DARWIN",
+    "file": "111_DARWIN.md",
+    "arxiv": "2611.22496",
+    "paper_title": "DARWIN: a Geospatial Foundation Model for Marine Intelligence",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "SeasonRainBench",
+    "file": "112_SeasonRainBench.md",
+    "arxiv": "2611.22281",
+    "paper_title": "SeasonRainBench: Global Seasonal Precipitation",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "ForeSay",
+    "file": "113_ForeSay.md",
+    "arxiv": "2611.20815",
+    "paper_title": "ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting",
+    "code": null,
+    "category": "radar"
+  },
+  {
+    "name": "SARVIA",
+    "file": "114_SARVIA.md",
+    "arxiv": "2611.22273",
+    "paper_title": "SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs",
+    "code": "https://github.com/zcablii/SARVIA",
+    "category": "eo"
+  },
+  {
+    "name": "PC-RF",
+    "file": "115_PC-RF.md",
+    "arxiv": "2611.22283",
+    "paper_title": "Towards Physics-Constrained Rectified Flow for Climate Downscaling: What Projections Can Certify?",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "Climate-Adaptive Weather FM / 天气基础模型在线气候适配",
+    "file": "116_ClimateAdaptiveWeatherFM.md",
+    "arxiv": "2611.27605",
+    "paper_title": "Adapting AI Weather Foundation Models to a Changing Climate",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "Inference-Time Temporal Consistency / 生成式区域气候降尺度推理时序一致性",
+    "file": "117_InferenceTimeTemporalConsistency.md",
+    "arxiv": "2611.27641",
+    "paper_title": "Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling",
+    "code": null,
+    "category": "prob"
   }
 ]
