@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-23（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-26（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -33,6 +33,9 @@
 - **Foundation Models for Weather and Climate** — 参见各模型论文引言与 [WeatherBench 2](https://github.com/google-research/weatherbench2) 相关综述章节（持续补充独立 survey 条目）。
 - **Large Models for Time Series and Spatio-Temporal Data: A Survey and Outlook** — Jin et al. (2023) [[Paper](https://arxiv.org/abs/2310.10196)]
 - **Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather** — Messori et al. (2026) [[Paper](https://arxiv.org/abs/2611.23863)]
+- **Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness** — Farajpoor et al. (2026) [[Paper](https://arxiv.org/abs/2611.30198)]
+- **A Comparison of Uncertainty in AI and Dynamical Climate Ensembles** — Landsberg et al. (2026) [[Paper](https://arxiv.org/abs/2611.31064)]
+- **Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments** — Luo et al. (2026) [[Paper](https://arxiv.org/abs/2611.31564)]
 
 ---
 
@@ -126,6 +129,8 @@
 - **WeatherCraft** (2026) [[Paper](https://arxiv.org/abs/2611.25570)] [[Code](https://github.com/Jinhan-Li/WeatherCraft)] — _Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens_
 - **PC-RF** (2026) [[Paper](https://arxiv.org/abs/2611.22283)] — _Towards Physics-Constrained Rectified Flow for Climate Downscaling: What Projections Can Certify?_
 - **Inference-Time Temporal Consistency / 生成式区域气候降尺度推理时序一致性** (2026) [[Paper](https://arxiv.org/abs/2611.27641)] — _Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling_
+- **ACE2.5-ERA5** (2026) [[Paper](https://arxiv.org/abs/2611.28315)] — _Stochastic climate emulation at reduced cost with ACE2.5-ERA5_
+- **MUNDO / 多分辨率生成式时间降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.30868)] — _MUNDO: a multiresolution generative framework for temporal downscaling_
 
 ---
 
@@ -215,6 +220,7 @@
 - **EarthVerse** — 面向动态地球系统与自然灾害的科学智能体基准，含 405 项可复现任务、199 个已记录事件与 19 类灾害 [[Paper](https://arxiv.org/abs/2608.23525)] [[Code](https://github.com/CuiZHIQ/Earth-Verse)]
 - **SyntheIce** — 面向冰盖内部层重建的合成雷达图（radargram）标注基准 [[Paper](https://arxiv.org/abs/2611.14728)] [[Code](https://github.com/iharp-institute/SyntheIce-Dataset)]
 - **SeasonRainBench** — 全球季节性降水（seasonal precipitation）预报基准 [[Paper](https://arxiv.org/abs/2611.22281)]
+- **ESM-Bench** — 评测 AI 编码智能体（coding agents）是否理解地球系统模式（ESM）物理与代码的基准，含 Noah-MP / CLM5 / MOM6 等 6 个仓库的 60 个开发者提交任务 [[Paper](https://arxiv.org/abs/2611.28477)]
 
 ---
 

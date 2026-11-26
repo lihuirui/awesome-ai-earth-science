@@ -934,5 +934,53 @@
     "paper_title": "Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling",
     "code": null,
     "category": "prob"
+  },
+  {
+    "name": "ACE2.5-ERA5",
+    "file": "118_ACE25ERA5.md",
+    "arxiv": "2611.28315",
+    "paper_title": "Stochastic climate emulation at reduced cost with ACE2.5-ERA5",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "MUNDO / 多分辨率生成式时间降尺度",
+    "file": "119_MUNDO.md",
+    "arxiv": "2611.30868",
+    "paper_title": "MUNDO: a multiresolution generative framework for temporal downscaling",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "ESM-Bench",
+    "file": "120_ESMBench.md",
+    "arxiv": "2611.28477",
+    "paper_title": "ESM-Bench: A Benchmark for Evaluating Whether AI Agents Understand Earth System Model Physics and Code",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "GeoFM Climate Resilience Review / 地理空间基础模型气候韧性综述",
+    "file": "121_GeoFMClimateResilienceReview.md",
+    "arxiv": "2611.30198",
+    "paper_title": "Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "AI vs Dynamical Ensemble Uncertainty / AI 与动力气候集合不确定性对比",
+    "file": "122_AIvsDynamicalEnsembleUncertainty.md",
+    "arxiv": "2611.31064",
+    "paper_title": "A Comparison of Uncertainty in AI and Dynamical Climate Ensembles",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "ML Weather Models Tornado Environments / ML 天气模型龙卷环境评估",
+    "file": "123_MLWeatherTornadoEval.md",
+    "arxiv": "2611.31564",
+    "paper_title": "Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments",
+    "code": null,
+    "category": "survey"
   }
 ]
