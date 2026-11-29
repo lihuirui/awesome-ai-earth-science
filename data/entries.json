@@ -982,5 +982,45 @@
     "paper_title": "Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments",
     "code": null,
     "category": "survey"
+  },
+  {
+    "name": "AWARE Data Readiness / 地球科学智能体数据就绪",
+    "file": "124_AWAREDataReadiness.md",
+    "arxiv": "2611.25209",
+    "paper_title": "From FAIR to AWARE: Data Readiness for Agentic AI in the Earth Sciences",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "LatENSO v1.0",
+    "file": "125_LatENSO.md",
+    "arxiv": "2611.34296",
+    "paper_title": "LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "Approximate Adjoint Hybrid Models / 混合模型近似伴随",
+    "file": "126_ApproxAdjointHybrid.md",
+    "arxiv": "2611.26095",
+    "paper_title": "Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "AlignPre",
+    "file": "127_AlignPre.md",
+    "arxiv": "2611.34101",
+    "paper_title": "AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting",
+    "code": null,
+    "category": "radar"
+  },
+  {
+    "name": "GFM Label-Error Benchmark / 标签误差 GFM 基准",
+    "file": "128_GFMLabelErrorBench.md",
+    "arxiv": "2611.30215",
+    "paper_title": "Benchmarking Geospatial Foundation Models under Calibrated Label Errors",
+    "code": null,
+    "category": "dataset"
   }
 ]

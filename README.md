@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-26（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-29（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -36,6 +36,7 @@
 - **Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness** — Farajpoor et al. (2026) [[Paper](https://arxiv.org/abs/2611.30198)]
 - **A Comparison of Uncertainty in AI and Dynamical Climate Ensembles** — Landsberg et al. (2026) [[Paper](https://arxiv.org/abs/2611.31064)]
 - **Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments** — Luo et al. (2026) [[Paper](https://arxiv.org/abs/2611.31564)]
+- **From FAIR to AWARE: Data Readiness for Agentic AI in the Earth Sciences** — Kuznetsov et al. (2026) [[Paper](https://arxiv.org/abs/2611.25209)]
 
 ---
 
@@ -100,6 +101,8 @@
 - **Rescene-ESM** (2026) [[Paper](https://arxiv.org/abs/2611.11066)] — _Rescene-ESM: an Earth system model built around a frozen AI weather model_
 - **PROLA** (2026) [[Paper](https://arxiv.org/abs/2611.11318)] — _PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling_
 - **ProtoCast** (2026) [[Paper](https://arxiv.org/abs/2611.25848)] — _Interpretable Prototype-Conditioned Adaptation for Weather Forecasting_
+- **LatENSO v1.0 / 学习型热带太平洋潜状态 ENSO 预报** (2026) [[Paper](https://arxiv.org/abs/2611.34296)] — _LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting_
+- **Approximate Adjoint / 混合模型在线学习近似伴随** (2026) [[Paper](https://arxiv.org/abs/2611.26095)] — _Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models_
 
 ---
 
@@ -140,6 +143,7 @@
 - **DGMR** (2021) [[Paper](https://arxiv.org/abs/2104.00954)] [[Code](https://github.com/openclimatefix/skillful_nowcasting)] — _Skillful Precipitation Nowcasting using Deep Generative Models of Radar_
 - **StormCast** (2024) [[Paper](https://arxiv.org/abs/2408.10958)] — _Kilometer-Scale Convection Allowing Model Emulation using Generative Diffusion Modeling_
 - **ForeSay** (2026) [[Paper](https://arxiv.org/abs/2611.20815)] — _ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting_
+- **AlignPre** (2026) [[Paper](https://arxiv.org/abs/2611.34101)] — _AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting_
 
 ---
 
@@ -221,6 +225,7 @@
 - **SyntheIce** — 面向冰盖内部层重建的合成雷达图（radargram）标注基准 [[Paper](https://arxiv.org/abs/2611.14728)] [[Code](https://github.com/iharp-institute/SyntheIce-Dataset)]
 - **SeasonRainBench** — 全球季节性降水（seasonal precipitation）预报基准 [[Paper](https://arxiv.org/abs/2611.22281)]
 - **ESM-Bench** — 评测 AI 编码智能体（coding agents）是否理解地球系统模式（ESM）物理与代码的基准，含 Noah-MP / CLM5 / MOM6 等 6 个仓库的 60 个开发者提交任务 [[Paper](https://arxiv.org/abs/2611.28477)]
+- **GFM Label-Error Benchmark / 标签误差下的地理空间基础模型基准** — 在四类经校准的空间结构化标签误差下评测 9 个编码器、6 种解码头与 10 个数据集的微调协议 [[Paper](https://arxiv.org/abs/2611.30215)]
 
 ---
 
