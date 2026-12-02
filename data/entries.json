@@ -1022,5 +1022,109 @@
     "paper_title": "Benchmarking Geospatial Foundation Models under Calibrated Label Errors",
     "code": null,
     "category": "dataset"
+  },
+  {
+    "name": "VistaCast",
+    "file": "129_VistaCast.md",
+    "arxiv": "2611.41660",
+    "paper_title": "VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "MERRA-Flow",
+    "file": "130_MERRAFlow.md",
+    "arxiv": "2611.34971",
+    "paper_title": "MERRA-Flow: Conditional Flow Matching for Multivariate Kilometer-Scale Downscaling of GEOS-FP",
+    "code": "https://github.com/afahadabdullah/MERRA21C-ML",
+    "category": "prob"
+  },
+  {
+    "name": "AIFS-TCSAT",
+    "file": "131_AIFS-TCSAT.md",
+    "arxiv": "2611.36626",
+    "paper_title": "AIFS-TCSAT: Causal Forecast Corrections from Intermittent Satellite Observations",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "Vernier",
+    "file": "132_Vernier.md",
+    "arxiv": "2611.39922",
+    "paper_title": "Vernier: Learning to Resolve Subkilometer Surface Weather from Observations",
+    "code": null,
+    "category": "station"
+  },
+  {
+    "name": "Arctic E2E",
+    "file": "133_ArcticE2E.md",
+    "arxiv": "2611.35016",
+    "paper_title": "Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "EAGLE",
+    "file": "134_EAGLE.md",
+    "arxiv": "2611.39279",
+    "paper_title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "EO-JEPA",
+    "file": "135_EO-JEPA.md",
+    "arxiv": "2611.41220",
+    "paper_title": "EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "ExtremePhysBench",
+    "file": "136_ExtremePhysBench.md",
+    "arxiv": "2611.35005",
+    "paper_title": "ExtremePhysBench: Do AI Weather Models Capture the Physical Structure of Extreme Weather Events?",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "CORDEX ML Downscaling Review / CORDEX 机器学习降尺度综述",
+    "file": "137_CORDEXMLDownscalingReview.md",
+    "arxiv": "2611.40450",
+    "paper_title": "Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "AIMIP Satellite-Era Evaluation / AIMIP 卫星时代物理一致性评估",
+    "file": "138_AIMIPSatelliteEraEval.md",
+    "arxiv": "2611.38495",
+    "paper_title": "Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "SH Test-Time Calibration / 球谐测试时校准",
+    "file": "139_SHTestTimeCalibration.md",
+    "arxiv": "2611.39581",
+    "paper_title": "Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "Hydrostatic Adjustment & Limiters / 免训练静力调整与限幅",
+    "file": "140_HydrostaticAdjustment.md",
+    "arxiv": "2611.38793",
+    "paper_title": "Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "CLM-JAX v3.2.46",
+    "file": "141_CLM-JAX.md",
+    "arxiv": "2611.34574",
+    "paper_title": "CLM-JAX v3.2.46: a differentiable, GPU-accelerated land surface model numerically indistinguishable from the Community Land Model 5.0",
+    "code": null,
+    "category": "other"
   }
 ]

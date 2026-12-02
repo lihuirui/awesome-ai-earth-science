@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-11-29（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-02（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -37,6 +37,8 @@
 - **A Comparison of Uncertainty in AI and Dynamical Climate Ensembles** — Landsberg et al. (2026) [[Paper](https://arxiv.org/abs/2611.31064)]
 - **Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments** — Luo et al. (2026) [[Paper](https://arxiv.org/abs/2611.31564)]
 - **From FAIR to AWARE: Data Readiness for Agentic AI in the Earth Sciences** — Kuznetsov et al. (2026) [[Paper](https://arxiv.org/abs/2611.25209)]
+- **Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges** — Rampal et al. (2026) [[Paper](https://arxiv.org/abs/2611.40450)]
+- **Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency** — Baxter et al. (2026) [[Paper](https://arxiv.org/abs/2611.38495)]
 
 ---
 
@@ -103,6 +105,7 @@
 - **ProtoCast** (2026) [[Paper](https://arxiv.org/abs/2611.25848)] — _Interpretable Prototype-Conditioned Adaptation for Weather Forecasting_
 - **LatENSO v1.0 / 学习型热带太平洋潜状态 ENSO 预报** (2026) [[Paper](https://arxiv.org/abs/2611.34296)] — _LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting_
 - **Approximate Adjoint / 混合模型在线学习近似伴随** (2026) [[Paper](https://arxiv.org/abs/2611.26095)] — _Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models_
+- **SH Test-Time Calibration / 球谐测试时校准** (2026) [[Paper](https://arxiv.org/abs/2611.39581)] — _Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration_
 
 ---
 
@@ -134,6 +137,8 @@
 - **Inference-Time Temporal Consistency / 生成式区域气候降尺度推理时序一致性** (2026) [[Paper](https://arxiv.org/abs/2611.27641)] — _Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling_
 - **ACE2.5-ERA5** (2026) [[Paper](https://arxiv.org/abs/2611.28315)] — _Stochastic climate emulation at reduced cost with ACE2.5-ERA5_
 - **MUNDO / 多分辨率生成式时间降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.30868)] — _MUNDO: a multiresolution generative framework for temporal downscaling_
+- **VistaCast / 一步生成式集合 S2S 预报** (2026) [[Paper](https://arxiv.org/abs/2611.41660)] — _VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble_
+- **MERRA-Flow / 条件流匹配千米级降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.34971)] [[Code](https://github.com/afahadabdullah/MERRA21C-ML)] — _MERRA-Flow: Conditional Flow Matching for Multivariate Kilometer-Scale Downscaling of GEOS-FP_
 
 ---
 
@@ -158,12 +163,14 @@
 - **Multispectral SWR Nowcasting / 多光谱地表短波辐射临近预报** (2026) [[Paper](https://arxiv.org/abs/2611.12999)] — _Direct Multispectral Satellite Nowcasting of Gridded Surface Solar Radiation_
 - **HybridCT** (2026) [[Paper](https://arxiv.org/abs/2611.16255)] — _HybridCT: ML Accelerated Tomography for Climate Relevant 3D Cloud Observations_
 - **GPROF V08** (2026) [[Paper](https://arxiv.org/abs/2611.19978)] [[Code](https://github.com/simonpf/gprof_nn)] — _GPROF V08: Improving Satellite Precipitation Estimates Across a Heterogeneous Constellation of Passive-Microwave Sensors_
+- **AIFS-TCSAT / 间歇卫星观测因果订正台风强度** (2026) [[Paper](https://arxiv.org/abs/2611.36626)] — _AIFS-TCSAT: Causal Forecast Corrections from Intermittent Satellite Observations_
 
 ---
 
 ## Station / 站点
 
 - **STGLDWeather** [[Code](https://github.com/ZhiPengWuBD/STGLD)]
+- **Vernier / 站点监督百米级地面天气降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.39922)] — _Vernier: Learning to Resolve Subkilometer Surface Weather from Observations_
 
 ---
 
@@ -191,6 +198,7 @@
 - **玑衡 / Jiheng**
 - **WeatherDreamer** (2026) [[Paper](https://arxiv.org/abs/2611.18393)] — _WeatherDreamer: Learning a World Model from Multimodal Earth Observations_
 - **AuroraChem** (2026) [[Paper](https://arxiv.org/abs/2611.24020)] — _Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model_
+- **Arctic E2E / 北极海冰与上层海洋端到端预报** (2026) [[Paper](https://arxiv.org/abs/2611.35016)] — _Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations_
 
 ---
 
@@ -210,6 +218,8 @@
 - **HaiRuo** (2026) [[Paper](https://arxiv.org/abs/2611.14136)] [[Code](https://github.com/xkqin/HaiRuo)] — _HaiRuo: Forecasting Ocean Eddies as Fields and Objects with a Satellite-Altimetry Foundation Model_
 - **DARWIN** (2026) [[Paper](https://arxiv.org/abs/2611.22496)] — _DARWIN: a Geospatial Foundation Model for Marine Intelligence_
 - **SARVIA** (2026) [[Paper](https://arxiv.org/abs/2611.22273)] [[Code](https://github.com/zcablii/SARVIA)] — _SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs_
+- **EAGLE / 任意模态证据感知生成潜变量** (2026) [[Paper](https://arxiv.org/abs/2611.39279)] — _EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation_
+- **EO-JEPA / 地表长时程潜空间世界模型** (2026) [[Paper](https://arxiv.org/abs/2611.41220)] — _EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation_
 
 ---
 
@@ -226,6 +236,7 @@
 - **SeasonRainBench** — 全球季节性降水（seasonal precipitation）预报基准 [[Paper](https://arxiv.org/abs/2611.22281)]
 - **ESM-Bench** — 评测 AI 编码智能体（coding agents）是否理解地球系统模式（ESM）物理与代码的基准，含 Noah-MP / CLM5 / MOM6 等 6 个仓库的 60 个开发者提交任务 [[Paper](https://arxiv.org/abs/2611.28477)]
 - **GFM Label-Error Benchmark / 标签误差下的地理空间基础模型基准** — 在四类经校准的空间结构化标签误差下评测 9 个编码器、6 种解码头与 10 个数据集的微调协议 [[Paper](https://arxiv.org/abs/2611.30215)]
+- **ExtremePhysBench** — 评测 AI 天气模型在热浪、寒潮、强降水与登陆台风等 820 个极端事件中是否捕捉风、温、湿物理结构的基准 [[Paper](https://arxiv.org/abs/2611.35005)]
 
 ---
 
@@ -242,6 +253,8 @@
 - **PhysXAI** (2026) [[Paper](https://arxiv.org/abs/2611.15053)] — _PhysXAI: A Theoretical Framework for Diagnosing Physical Hallucinations in Weather Foundation Models_
 - **AI-NWP FP16 Inference / 半精度推理** (2026) [[Paper](https://arxiv.org/abs/2611.09573)] [[Code](https://github.com/sieste/ai-nwp-fp16)] — _Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost_
 - **Climate-Adaptive Weather FM / 天气基础模型在线气候适配** (2026) [[Paper](https://arxiv.org/abs/2611.27605)] — _Adapting AI Weather Foundation Models to a Changing Climate_
+- **Hydrostatic Adjustment & Limiters / 免训练静力调整实现多年稳定滚动** (2026) [[Paper](https://arxiv.org/abs/2611.38793)] — _Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models_
+- **CLM-JAX v3.2.46 / 可微 GPU 陆面模式** (2026) [[Paper](https://arxiv.org/abs/2611.34574)] — _CLM-JAX v3.2.46: a differentiable, GPU-accelerated land surface model numerically indistinguishable from the Community Land Model 5.0_
 
 ---
 
