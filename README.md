@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-02（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-05（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -39,6 +39,11 @@
 - **From FAIR to AWARE: Data Readiness for Agentic AI in the Earth Sciences** — Kuznetsov et al. (2026) [[Paper](https://arxiv.org/abs/2611.25209)]
 - **Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges** — Rampal et al. (2026) [[Paper](https://arxiv.org/abs/2611.40450)]
 - **Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency** — Baxter et al. (2026) [[Paper](https://arxiv.org/abs/2611.38495)]
+- **Causal collapse in autoregressive AI emulators of the coupled Earth system** — Barnes et al. (2026) [[Paper](https://arxiv.org/abs/2612.03601)]
+- **ENSO Simulation in a Coupled AI Climate Emulator** — Tello et al. (2026) [[Paper](https://arxiv.org/abs/2612.02784)]
+- **Observation-space verification of AI weather models in JEDI** — Gas et al. (2026) [[Paper](https://arxiv.org/abs/2612.02723)]
+- **Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction** — Nie et al. (2026) [[Paper](https://arxiv.org/abs/2612.06156)]
+- **A stage-by-stage checklist for responsible AI in weather and climate modelling** — Mozaffari et al. (2026) [[Paper](https://arxiv.org/abs/2612.01953)]
 
 ---
 
@@ -52,6 +57,7 @@
 - **GraphCast** (2022) [[Paper](https://arxiv.org/abs/2212.12794)] [[Code](https://github.com/google-deepmind/weathernext)] — _GraphCast: Learning skillful medium-range global weather forecasting_
 - **SeaCast** (2024) [[Paper](https://arxiv.org/abs/2410.11807)] — _Regional Ocean Forecasting with Hierarchical Graph Neural Networks_
 - **GraphRiverCast** (2026) [[Paper](https://arxiv.org/abs/2602.22293)] — _Learning global river system hydrodynamics with a topology-informed foundation model_
+- **AOG-Net / 自适应海洋图与双向 Mamba 海温预报** (2026) [[Paper](https://arxiv.org/abs/2612.02988)] [[Code](https://github.com/DEI-OUC/AOG-Net)] — _AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting_
 
 ### CNN
 
@@ -139,6 +145,9 @@
 - **MUNDO / 多分辨率生成式时间降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.30868)] — _MUNDO: a multiresolution generative framework for temporal downscaling_
 - **VistaCast / 一步生成式集合 S2S 预报** (2026) [[Paper](https://arxiv.org/abs/2611.41660)] — _VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble_
 - **MERRA-Flow / 条件流匹配千米级降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.34971)] [[Code](https://github.com/afahadabdullah/MERRA21C-ML)] — _MERRA-Flow: Conditional Flow Matching for Multivariate Kilometer-Scale Downscaling of GEOS-FP_
+- **Rescene-S2S / 多时钟生成式次季节预报** (2026) [[Paper](https://arxiv.org/abs/2612.05767)] — _Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S_
+- **Hyan / 状态自适应隐层扰动集合预报** (2026) [[Paper](https://arxiv.org/abs/2612.05152)] — _Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting_
+- **Genevra / 流匹配气候变率生成仿真** (2026) [[Paper](https://arxiv.org/abs/2612.02227)] — _Generative emulation of past and near-future climate variability_
 
 ---
 
@@ -149,6 +158,7 @@
 - **StormCast** (2024) [[Paper](https://arxiv.org/abs/2408.10958)] — _Kilometer-Scale Convection Allowing Model Emulation using Generative Diffusion Modeling_
 - **ForeSay** (2026) [[Paper](https://arxiv.org/abs/2611.20815)] — _ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting_
 - **AlignPre** (2026) [[Paper](https://arxiv.org/abs/2611.34101)] — _AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting_
+- **DistillCast / 自蒸馏在线偏好优化降水临近** (2026) [[Paper](https://arxiv.org/abs/2612.05292)] — _DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting_
 
 ---
 
@@ -164,6 +174,8 @@
 - **HybridCT** (2026) [[Paper](https://arxiv.org/abs/2611.16255)] — _HybridCT: ML Accelerated Tomography for Climate Relevant 3D Cloud Observations_
 - **GPROF V08** (2026) [[Paper](https://arxiv.org/abs/2611.19978)] [[Code](https://github.com/simonpf/gprof_nn)] — _GPROF V08: Improving Satellite Precipitation Estimates Across a Heterogeneous Constellation of Passive-Microwave Sensors_
 - **AIFS-TCSAT / 间歇卫星观测因果订正台风强度** (2026) [[Paper](https://arxiv.org/abs/2611.36626)] — _AIFS-TCSAT: Causal Forecast Corrections from Intermittent Satellite Observations_
+- **IRRADIA / 高光谱红外辐射传输神经仿真** (2026) [[Paper](https://arxiv.org/abs/2612.05495)] — _IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors_
+- **Arctic Sea Ice GenAI Record / 生成式 AI 增强分辨率北极海冰长序列** (2026) [[Paper](https://arxiv.org/abs/2612.04572)] — _A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI_
 
 ---
 
@@ -171,6 +183,7 @@
 
 - **STGLDWeather** [[Code](https://github.com/ZhiPengWuBD/STGLD)]
 - **Vernier / 站点监督百米级地面天气降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.39922)] — _Vernier: Learning to Resolve Subkilometer Surface Weather from Observations_
+- **Wind Gust Tabular FM / 表格基础模型阵风临近** (2026) [[Paper](https://arxiv.org/abs/2612.02711)] — _Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model_
 
 ---
 
@@ -220,6 +233,8 @@
 - **SARVIA** (2026) [[Paper](https://arxiv.org/abs/2611.22273)] [[Code](https://github.com/zcablii/SARVIA)] — _SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs_
 - **EAGLE / 任意模态证据感知生成潜变量** (2026) [[Paper](https://arxiv.org/abs/2611.39279)] — _EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation_
 - **EO-JEPA / 地表长时程潜空间世界模型** (2026) [[Paper](https://arxiv.org/abs/2611.41220)] — _EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation_
+- **HeteroMix / 元数据条件混合专家 EO 基础模型** (2026) [[Paper](https://arxiv.org/abs/2612.03257)] [[Code](https://github.com/jinsun1999/HeteroMix)] — _HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation_
+- **Pale Blue Dot on a Dime / 算力高效遥感基础模型预训练** (2026) [[Paper](https://arxiv.org/abs/2612.03025)] — _Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing_
 
 ---
 
@@ -237,6 +252,8 @@
 - **ESM-Bench** — 评测 AI 编码智能体（coding agents）是否理解地球系统模式（ESM）物理与代码的基准，含 Noah-MP / CLM5 / MOM6 等 6 个仓库的 60 个开发者提交任务 [[Paper](https://arxiv.org/abs/2611.28477)]
 - **GFM Label-Error Benchmark / 标签误差下的地理空间基础模型基准** — 在四类经校准的空间结构化标签误差下评测 9 个编码器、6 种解码头与 10 个数据集的微调协议 [[Paper](https://arxiv.org/abs/2611.30215)]
 - **ExtremePhysBench** — 评测 AI 天气模型在热浪、寒潮、强降水与登陆台风等 820 个极端事件中是否捕捉风、温、湿物理结构的基准 [[Paper](https://arxiv.org/abs/2611.35005)]
+- **SciOVS** — 面向科学应用的地球观测开放词汇分割（Open-Vocabulary Segmentation）基准 [[Paper](https://arxiv.org/abs/2612.03538)]
+- **ICE-T** — 整合多次机载外场试验的冰晶嵌入（ice crystal embeddings）与热力学协调数据集 [[Paper](https://arxiv.org/abs/2612.04939)]
 
 ---
 

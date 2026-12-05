@@ -1126,5 +1126,141 @@
     "paper_title": "CLM-JAX v3.2.46: a differentiable, GPU-accelerated land surface model numerically indistinguishable from the Community Land Model 5.0",
     "code": null,
     "category": "other"
+  },
+  {
+    "name": "Causal collapse in autoregressive AI emulators of the coupled Earth system",
+    "file": "142_Causal-collapse.md",
+    "arxiv": "2612.03601",
+    "paper_title": "Causal collapse in autoregressive AI emulators of the coupled Earth system",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "ENSO Simulation in a Coupled AI Climate Emulator",
+    "file": "143_ENSO-in-SamudrACE.md",
+    "arxiv": "2612.02784",
+    "paper_title": "ENSO Simulation in a Coupled AI Climate Emulator",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "Observation-space verification of AI weather models in JEDI",
+    "file": "144_JEDI-obs-space-verification.md",
+    "arxiv": "2612.02723",
+    "paper_title": "Observation-space verification of AI weather models in JEDI",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction",
+    "file": "145_NeuralGCM-seasonal-boundary-forcing.md",
+    "arxiv": "2612.06156",
+    "paper_title": "Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "A stage-by-stage checklist for responsible AI in weather and climate modelling",
+    "file": "146_Responsible-AI-checklist.md",
+    "arxiv": "2612.01953",
+    "paper_title": "A stage-by-stage checklist for responsible AI in weather and climate modelling",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "AOG-Net / 自适应海洋图与双向 Mamba 海温预报",
+    "file": "147_AOG-Net.md",
+    "arxiv": "2612.02988",
+    "paper_title": "AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting",
+    "code": "https://github.com/DEI-OUC/AOG-Net",
+    "category": "gnn"
+  },
+  {
+    "name": "Rescene-S2S / 多时钟生成式次季节预报",
+    "file": "148_Rescene-S2S.md",
+    "arxiv": "2612.05767",
+    "paper_title": "Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "Hyan / 状态自适应隐层扰动集合预报",
+    "file": "149_Hyan.md",
+    "arxiv": "2612.05152",
+    "paper_title": "Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "Genevra / 流匹配气候变率生成仿真",
+    "file": "150_Genevra.md",
+    "arxiv": "2612.02227",
+    "paper_title": "Generative emulation of past and near-future climate variability",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "DistillCast / 自蒸馏在线偏好优化降水临近",
+    "file": "151_DistillCast.md",
+    "arxiv": "2612.05292",
+    "paper_title": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
+    "code": null,
+    "category": "radar"
+  },
+  {
+    "name": "IRRADIA / 高光谱红外辐射传输神经仿真",
+    "file": "152_IRRADIA.md",
+    "arxiv": "2612.05495",
+    "paper_title": "IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "Arctic Sea Ice GenAI Record / 生成式 AI 增强分辨率北极海冰长序列",
+    "file": "153_Arctic-Sea-Ice-GenAI-Record.md",
+    "arxiv": "2612.04572",
+    "paper_title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "Wind Gust Tabular FM / 表格基础模型阵风临近",
+    "file": "154_Wind-Gust-Tabular-FM.md",
+    "arxiv": "2612.02711",
+    "paper_title": "Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model",
+    "code": null,
+    "category": "station"
+  },
+  {
+    "name": "HeteroMix / 元数据条件混合专家 EO 基础模型",
+    "file": "155_HeteroMix.md",
+    "arxiv": "2612.03257",
+    "paper_title": "HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation",
+    "code": "https://github.com/jinsun1999/HeteroMix",
+    "category": "eo"
+  },
+  {
+    "name": "Pale Blue Dot on a Dime / 算力高效遥感基础模型预训练",
+    "file": "156_Pale-Blue-Dot-on-a-Dime.md",
+    "arxiv": "2612.03025",
+    "paper_title": "Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "SciOVS",
+    "file": "157_SciOVS.md",
+    "arxiv": "2612.03538",
+    "paper_title": "SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "ICE-T",
+    "file": "158_ICE-T.md",
+    "arxiv": "2612.04939",
+    "paper_title": "ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset",
+    "code": null,
+    "category": "dataset"
   }
 ]
