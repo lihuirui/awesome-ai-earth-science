@@ -1262,5 +1262,117 @@
     "paper_title": "ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset",
     "code": null,
     "category": "dataset"
+  },
+  {
+    "name": "A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test",
+    "file": "159_DLESyM-aquaplanet-OOD.md",
+    "arxiv": "2612.08463",
+    "paper_title": "A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "The verifying reference decides which weather ensemble looks calibrated for warm extremes",
+    "file": "160_Verifying-reference-for-warm-extremes.md",
+    "arxiv": "2612.07002",
+    "paper_title": "The verifying reference decides which weather ensemble looks calibrated for warm extremes",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States",
+    "file": "161_HENS-SFNO-S2S-precipitation-calibration.md",
+    "arxiv": "2612.06736",
+    "paper_title": "Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "Varda-single-1.0 / 瑞士复杂地形 1 km 拉伸网格图 Transformer 预报",
+    "file": "162_Varda-single-1-0.md",
+    "arxiv": "2610.01835",
+    "paper_title": "Varda-single-1.0: deterministic data-driven weather forecasting at 1 km resolution over Switzerland's complex topography",
+    "code": null,
+    "category": "gnn"
+  },
+  {
+    "name": "Prithvi-WxCv2 / 跨区域零样本千米级天气模拟器",
+    "file": "163_Prithvi-WxCv2.md",
+    "arxiv": "2612.06594",
+    "paper_title": "Km-scale weather forecasts in regions with little to no data",
+    "code": null,
+    "category": "tf"
+  },
+  {
+    "name": "TG-PFT / 地形引导渐进聚焦 Transformer 洪水图降尺度",
+    "file": "164_TG-PFT.md",
+    "arxiv": "2612.06336",
+    "paper_title": "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling",
+    "code": "https://github.com/WilliamLUO0/TG-PFT",
+    "category": "tf"
+  },
+  {
+    "name": "GC-EdCastX / 物理引导全球海洋中尺度涡预报",
+    "file": "165_GC-EdCastX.md",
+    "arxiv": "2612.07085",
+    "paper_title": "Forecasting Global Ocean Eddies with Physics-Informed Deep Learning",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "Gray-swan Steering / 作用量最小化引导扩散仿真器生成灰天鹅极端",
+    "file": "166_Gray-swan-Steering.md",
+    "arxiv": "2612.09432",
+    "paper_title": "Test-time steering of AI models to out-of-distribution gray-swan extremes",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "OCELOT FSOI / 观测驱动神经天气模型的梯度观测影响验证",
+    "file": "167_OCELOT-FSOI.md",
+    "arxiv": "2612.07864",
+    "paper_title": "Validating Gradient-Based Observation Impact in an Observation-Driven Neural Weather Model",
+    "code": "https://github.com/NOAA-EMC/ocelot",
+    "category": "multi"
+  },
+  {
+    "name": "AE-B / 自编码器流依赖背景误差协方差",
+    "file": "168_AE-B.md",
+    "arxiv": "2612.06548",
+    "paper_title": "Autoencoder-based Background Error Covariance Model",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "StCF / 状态校正加性台风强度预报",
+    "file": "169_StCF.md",
+    "arxiv": "2612.06773",
+    "paper_title": "How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "AlphaEarth Tree Eval / AlphaEarth 嵌入树种（属）分类评测",
+    "file": "170_AlphaEarth-Tree-Eval.md",
+    "arxiv": "2612.07850",
+    "paper_title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "COIN / TabPFN 上下文学习免训练遥感制图",
+    "file": "171_COIN.md",
+    "arxiv": "2612.06662",
+    "paper_title": "COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "StormDesk",
+    "file": "172_StormDesk.md",
+    "arxiv": "2612.07644",
+    "paper_title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+    "code": "https://github.com/USTC-AI4EEE/StormDesk",
+    "category": "dataset"
   }
 ]
