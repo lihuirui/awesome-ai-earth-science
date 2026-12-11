@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-08（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-11（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -47,6 +47,8 @@
 - **A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test** — Yik et al. (2026) [[Paper](https://arxiv.org/abs/2612.08463)]
 - **The verifying reference decides which weather ensemble looks calibrated for warm extremes** — Torghabeh et al. (2026) [[Paper](https://arxiv.org/abs/2612.07002)]
 - **Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States** — Torghabeh et al. (2026) [[Paper](https://arxiv.org/abs/2612.06736)]
+- **High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill** — Shi et al. (2026) [[Paper](https://arxiv.org/abs/2612.09865)]
+- **Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives** — Bommer et al. (2026) [[Paper](https://arxiv.org/abs/2612.16160)]
 
 ---
 
@@ -119,6 +121,7 @@
 - **Approximate Adjoint / 混合模型在线学习近似伴随** (2026) [[Paper](https://arxiv.org/abs/2611.26095)] — _Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models_
 - **SH Test-Time Calibration / 球谐测试时校准** (2026) [[Paper](https://arxiv.org/abs/2611.39581)] — _Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration_
 - **GC-EdCastX / 物理引导全球海洋中尺度涡预报** (2026) [[Paper](https://arxiv.org/abs/2612.07085)] — _Forecasting Global Ocean Eddies with Physics-Informed Deep Learning_
+- **Physics-Guided Weight Editing / LLM 智能体物理引导权重编辑修正 AI 天气模式动力偏差** (2026) [[Paper](https://arxiv.org/abs/2612.11187)] — _Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs_
 
 ---
 
@@ -156,6 +159,7 @@
 - **Hyan / 状态自适应隐层扰动集合预报** (2026) [[Paper](https://arxiv.org/abs/2612.05152)] — _Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting_
 - **Genevra / 流匹配气候变率生成仿真** (2026) [[Paper](https://arxiv.org/abs/2612.02227)] — _Generative emulation of past and near-future climate variability_
 - **Gray-swan Steering / 作用量最小化引导扩散仿真器生成灰天鹅极端** (2026) [[Paper](https://arxiv.org/abs/2612.09432)] — _Test-time steering of AI models to out-of-distribution gray-swan extremes_
+- **Diffusion + SDA 降水 / 扩散先验结合得分数据同化的千米级逐小时降水** (2026) [[Paper](https://arxiv.org/abs/2612.14729)] — _Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data_
 
 ---
 
@@ -167,6 +171,7 @@
 - **ForeSay** (2026) [[Paper](https://arxiv.org/abs/2611.20815)] — _ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting_
 - **AlignPre** (2026) [[Paper](https://arxiv.org/abs/2611.34101)] — _AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting_
 - **DistillCast / 自蒸馏在线偏好优化降水临近** (2026) [[Paper](https://arxiv.org/abs/2612.05292)] — _DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting_
+- **IMALCast / 强度感知多模态对齐强降水临近预报** (2026) [[Paper](https://arxiv.org/abs/2612.10714)] — _IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting_
 
 ---
 
@@ -184,6 +189,7 @@
 - **AIFS-TCSAT / 间歇卫星观测因果订正台风强度** (2026) [[Paper](https://arxiv.org/abs/2611.36626)] — _AIFS-TCSAT: Causal Forecast Corrections from Intermittent Satellite Observations_
 - **IRRADIA / 高光谱红外辐射传输神经仿真** (2026) [[Paper](https://arxiv.org/abs/2612.05495)] — _IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors_
 - **Arctic Sea Ice GenAI Record / 生成式 AI 增强分辨率北极海冰长序列** (2026) [[Paper](https://arxiv.org/abs/2612.04572)] — _A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI_
+- **DaYu-3DCloudRet / 双静止卫星条件扩散三维云特性反演** (2026) [[Paper](https://arxiv.org/abs/2612.11057)] — _DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model_
 
 ---
 
@@ -192,6 +198,7 @@
 - **STGLDWeather** [[Code](https://github.com/ZhiPengWuBD/STGLD)]
 - **Vernier / 站点监督百米级地面天气降尺度** (2026) [[Paper](https://arxiv.org/abs/2611.39922)] — _Vernier: Learning to Resolve Subkilometer Surface Weather from Observations_
 - **Wind Gust Tabular FM / 表格基础模型阵风临近** (2026) [[Paper](https://arxiv.org/abs/2612.02711)] — _Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model_
+- **HIAC / 历史新息感知的网格到站点天气订正** (2026) [[Paper](https://arxiv.org/abs/2612.16952)] — _HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting_
 
 ---
 
@@ -223,6 +230,9 @@
 - **OCELOT FSOI / 观测驱动神经天气模型的梯度观测影响验证** (2026) [[Paper](https://arxiv.org/abs/2612.07864)] [[Code](https://github.com/NOAA-EMC/ocelot)] — _Validating Gradient-Based Observation Impact in an Observation-Driven Neural Weather Model_
 - **AE-B / 自编码器流依赖背景误差协方差** (2026) [[Paper](https://arxiv.org/abs/2612.06548)] — _Autoencoder-based Background Error Covariance Model_
 - **StCF / 状态校正加性台风强度预报** (2026) [[Paper](https://arxiv.org/abs/2612.06773)] — _How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting_
+- **HealDA v2 / 观测直接同化并超越 ERA5 初始化的 AI 同化** (2026) [[Paper](https://arxiv.org/abs/2612.15734)] — _HealDA v2: Scaling AI data assimilation until it outperforms its own training target_
+- **DeepAM / 风暴中心角动量场学习的台风强度预报** (2026) [[Paper](https://arxiv.org/abs/2612.16346)] [[Code](https://github.com/USTC-AI4EEE/DeepAM)] — _DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning_
+- **RD-GNN / 观测驱动的中国城市天气与空气污染联合预报** (2026) [[Paper](https://arxiv.org/abs/2612.16758)] — _Observation-driven joint forecasts of urban weather and air pollution across China_
 
 ---
 
@@ -248,6 +258,7 @@
 - **Pale Blue Dot on a Dime / 算力高效遥感基础模型预训练** (2026) [[Paper](https://arxiv.org/abs/2612.03025)] — _Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing_
 - **AlphaEarth Tree Eval / AlphaEarth 嵌入树种（属）分类评测** (2026) [[Paper](https://arxiv.org/abs/2612.07850)] — _Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer_
 - **COIN / TabPFN 上下文学习免训练遥感制图** (2026) [[Paper](https://arxiv.org/abs/2612.06662)] — _COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning_
+- **TerraMoisture / TerraMind 卫星基础模型嵌入估计全球根区土壤湿度** (2026) [[Paper](https://arxiv.org/abs/2612.14734)] [[Code](https://github.com/prajzwal08/terramoisture)] — _TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time_
 
 ---
 
@@ -268,6 +279,8 @@
 - **SciOVS** — 面向科学应用的地球观测开放词汇分割（Open-Vocabulary Segmentation）基准 [[Paper](https://arxiv.org/abs/2612.03538)]
 - **ICE-T** — 整合多次机载外场试验的冰晶嵌入（ice crystal embeddings）与热力学协调数据集 [[Paper](https://arxiv.org/abs/2612.04939)]
 - **StormDesk** — 在 1,433 个台风预报时次上评测零样本大语言模型（LLM）智能体相对工具与基线带来多少可用科学知识的受控评测协议 [[Paper](https://arxiv.org/abs/2612.07644)] [[Code](https://github.com/USTC-AI4EEE/StormDesk)]
+- **NIMBUS** — 面向最长 6 小时降水临近预报的公开多模态基准，用于受控分析模态组合、输入上下文、融合与模型设计 [[Paper](https://arxiv.org/abs/2612.10303)]
+- **GloSAR-CDC** — 全球尺度双时相 SAR 变化检测与变化描述（change captioning）联合基准，含 10,898 对 Sentinel-1 影像与 54,490 条英文变化描述 [[Paper](https://arxiv.org/abs/2612.11056)] [[Code](https://github.com/hitjiao/GloSAR-CDC)]
 
 ---
 

@@ -1374,5 +1374,109 @@
     "paper_title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
     "code": "https://github.com/USTC-AI4EEE/StormDesk",
     "category": "dataset"
+  },
+  {
+    "name": "High ENSO Self-Predictability in SamudrACE",
+    "file": "173_SamudrACE-ENSO.md",
+    "arxiv": "2612.09865",
+    "paper_title": "High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "DLWP Mechanistic Intervention Perspective",
+    "file": "174_DLWP-Intervention.md",
+    "arxiv": "2612.16160",
+    "paper_title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "Physics-Guided Weight Editing / LLM 智能体物理引导权重编辑修正 AI 天气模式动力偏差",
+    "file": "175_Physics-Guided-Weight-Editing.md",
+    "arxiv": "2612.11187",
+    "paper_title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "Diffusion + SDA 降水 / 扩散先验结合得分数据同化的千米级逐小时降水",
+    "file": "176_Diffusion-SDA-Precip.md",
+    "arxiv": "2612.14729",
+    "paper_title": "Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "IMALCast / 强度感知多模态对齐强降水临近预报",
+    "file": "177_IMALCast.md",
+    "arxiv": "2612.10714",
+    "paper_title": "IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting",
+    "code": null,
+    "category": "radar"
+  },
+  {
+    "name": "DaYu-3DCloudRet / 双静止卫星条件扩散三维云特性反演",
+    "file": "178_DaYu-3DCloudRet.md",
+    "arxiv": "2612.11057",
+    "paper_title": "DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "HIAC / 历史新息感知的网格到站点天气订正",
+    "file": "179_HIAC.md",
+    "arxiv": "2612.16952",
+    "paper_title": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
+    "code": null,
+    "category": "station"
+  },
+  {
+    "name": "HealDA v2 / 观测直接同化并超越 ERA5 初始化的 AI 同化",
+    "file": "180_HealDA-v2.md",
+    "arxiv": "2612.15734",
+    "paper_title": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "DeepAM / 风暴中心角动量场学习的台风强度预报",
+    "file": "181_DeepAM.md",
+    "arxiv": "2612.16346",
+    "paper_title": "DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning",
+    "code": "https://github.com/USTC-AI4EEE/DeepAM",
+    "category": "multi"
+  },
+  {
+    "name": "RD-GNN / 观测驱动的中国城市天气与空气污染联合预报",
+    "file": "182_RD-GNN.md",
+    "arxiv": "2612.16758",
+    "paper_title": "Observation-driven joint forecasts of urban weather and air pollution across China",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "TerraMoisture / TerraMind 卫星基础模型嵌入估计全球根区土壤湿度",
+    "file": "183_TerraMoisture.md",
+    "arxiv": "2612.14734",
+    "paper_title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
+    "code": "https://github.com/prajzwal08/terramoisture",
+    "category": "eo"
+  },
+  {
+    "name": "NIMBUS",
+    "file": "184_NIMBUS.md",
+    "arxiv": "2612.10303",
+    "paper_title": "NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "GloSAR-CDC",
+    "file": "185_GloSAR-CDC.md",
+    "arxiv": "2612.11056",
+    "paper_title": "GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning",
+    "code": "https://github.com/hitjiao/GloSAR-CDC",
+    "category": "dataset"
   }
 ]
