@@ -1478,5 +1478,37 @@
     "paper_title": "GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning",
     "code": "https://github.com/hitjiao/GloSAR-CDC",
     "category": "dataset"
+  },
+  {
+    "name": "FourKoopNet / Koopman 演化的可复用天气动力表征",
+    "file": "186_FourKoopNet.md",
+    "arxiv": "2612.17825",
+    "paper_title": "FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution",
+    "code": null,
+    "category": "no"
+  },
+  {
+    "name": "PlaSTiC / 可微大气环流模式自动生成伴随的全球 4D-Var 同化",
+    "file": "187_PlaSTiC.md",
+    "arxiv": "2612.18269",
+    "paper_title": "Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "CCMT-WB / 水分平衡约束的上下文条件多模态 Transformer 多深度土壤湿度估计",
+    "file": "188_CCMT-WB.md",
+    "arxiv": "2612.18136",
+    "paper_title": "Context-Conditioned Multimodal Transformer With Water-Balance Dynamics for Multi-Depth Soil Moisture Estimation on a 10-m Grid",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "EO-DINO / 无标签自蒸馏的光学与雷达地球观测基础模型",
+    "file": "189_EO-DINO.md",
+    "arxiv": "2612.18500",
+    "paper_title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+    "code": null,
+    "category": "eo"
   }
 ]

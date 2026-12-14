@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-11（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-14（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -81,6 +81,7 @@
 - **ACE2-SOM** (2024) [[Paper](https://arxiv.org/abs/2412.04418)] [[Code](https://github.com/ai2cm/ace)] — _ACE2-SOM: Coupling an ML atmospheric emulator to a slab ocean and learning the sensitivity of climate to changed CO$_2$_
 - **LCG-SFNO** (2026) [[Paper](https://arxiv.org/abs/2611.03411)] — _Low-Rank Clebsch--Gordan Coupling for Equivariant Spherical Forecasting_
 - **DIAGNO** (2026) [[Paper](https://arxiv.org/abs/2611.16356)] [[Code](https://github.com/jingwei-sjtu/DIAGNO)] — _DIAGNO: Diagonal Spherical Neural Operators for Heterogeneous Earth Dynamics Modeling_
+- **FourKoopNet / Koopman 演化的可复用天气动力表征** (2026) [[Paper](https://arxiv.org/abs/2612.17825)] — _FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution_
 
 ### Transformer
 
@@ -233,6 +234,8 @@
 - **HealDA v2 / 观测直接同化并超越 ERA5 初始化的 AI 同化** (2026) [[Paper](https://arxiv.org/abs/2612.15734)] — _HealDA v2: Scaling AI data assimilation until it outperforms its own training target_
 - **DeepAM / 风暴中心角动量场学习的台风强度预报** (2026) [[Paper](https://arxiv.org/abs/2612.16346)] [[Code](https://github.com/USTC-AI4EEE/DeepAM)] — _DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning_
 - **RD-GNN / 观测驱动的中国城市天气与空气污染联合预报** (2026) [[Paper](https://arxiv.org/abs/2612.16758)] — _Observation-driven joint forecasts of urban weather and air pollution across China_
+- **PlaSTiC / 可微大气环流模式自动生成伴随的全球 4D-Var 同化** (2026) [[Paper](https://arxiv.org/abs/2612.18269)] — _Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation_
+- **CCMT-WB / 水分平衡约束的上下文条件多模态 Transformer 多深度土壤湿度估计** (2026) [[Paper](https://arxiv.org/abs/2612.18136)] — _Context-Conditioned Multimodal Transformer With Water-Balance Dynamics for Multi-Depth Soil Moisture Estimation on a 10-m Grid_
 
 ---
 
@@ -259,6 +262,7 @@
 - **AlphaEarth Tree Eval / AlphaEarth 嵌入树种（属）分类评测** (2026) [[Paper](https://arxiv.org/abs/2612.07850)] — _Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer_
 - **COIN / TabPFN 上下文学习免训练遥感制图** (2026) [[Paper](https://arxiv.org/abs/2612.06662)] — _COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning_
 - **TerraMoisture / TerraMind 卫星基础模型嵌入估计全球根区土壤湿度** (2026) [[Paper](https://arxiv.org/abs/2612.14734)] [[Code](https://github.com/prajzwal08/terramoisture)] — _TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time_
+- **EO-DINO / 无标签自蒸馏的光学与雷达地球观测基础模型** (2026) [[Paper](https://arxiv.org/abs/2612.18500)] — _EO-DINO: Self-Distillation with No Labels for Earth Observation_
 
 ---
 
