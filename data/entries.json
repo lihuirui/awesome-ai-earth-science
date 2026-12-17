@@ -1510,5 +1510,197 @@
     "paper_title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
     "code": null,
     "category": "eo"
+  },
+  {
+    "name": "HazardX / 自然灾害监测与预报多模态基础模型综述",
+    "file": "190_HazardX.md",
+    "arxiv": "2612.23292",
+    "paper_title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+    "code": "https://github.com/HydroPML/HazardX",
+    "category": "survey"
+  },
+  {
+    "name": "CSU-StratCast SSW / 全球集合 AI 天气模式中的爆发性平流层增温评估",
+    "file": "191_CSU-StratCast SSW.md",
+    "arxiv": "2612.19357",
+    "paper_title": "Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble AI Weather Model",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "多源遥感变化分析综述 / 从变化检测到变化理解",
+    "file": "192_多源遥感变化分析综述.md",
+    "arxiv": "2612.20919",
+    "paper_title": "The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "FastNet v2.0 / 图 Transformer 全球确定性机器学习天气预报",
+    "file": "193_FastNet v2.0.md",
+    "arxiv": "2612.26768",
+    "paper_title": "Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic)",
+    "code": null,
+    "category": "gnn"
+  },
+  {
+    "name": "HydroGCN / 浅水模型的图神经网络代理用于洪泛区水深预测",
+    "file": "194_HydroGCN.md",
+    "arxiv": "2612.19099",
+    "paper_title": "HydroGCN: A Graph Neural Network surrogate of a shallow-water model for floodplain water-depth prediction -- application to the Lower Severn floodplain, UK",
+    "code": null,
+    "category": "gnn"
+  },
+  {
+    "name": "Canada Wildfire Burn Probability / 基于观测的加拿大次年野火燃烧概率预测",
+    "file": "195_Canada Wildfire Burn Probability.md",
+    "arxiv": "2612.25373",
+    "paper_title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "Hurricane Coastal Flood Emulator / 广义分层采样的飓风海岸洪水社区尺度深度学习仿真",
+    "file": "196_Hurricane Coastal Flood Emulator.md",
+    "arxiv": "2612.23256",
+    "paper_title": "Deep learning for community-scale emulation of hurricane-driven coastal flooding with generalized stratified sampling",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "ClimFlow / 图引导状态空间模型学习气候遥相关",
+    "file": "197_ClimFlow.md",
+    "arxiv": "2612.24319",
+    "paper_title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "DeepRisk / 连接气候模式输出与资产级基础设施风险的端到端 AI 框架",
+    "file": "198_DeepRisk.md",
+    "arxiv": "2612.26174",
+    "paper_title": "DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "AlphaCast / 基于扩散的概率天气预报系统",
+    "file": "199_AlphaCast.md",
+    "arxiv": "2612.23267",
+    "paper_title": "AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "AnaMorph / 类比初始化潜空间输运的跨区域概率降尺度",
+    "file": "200_AnaMorph.md",
+    "arxiv": "2612.23252",
+    "paper_title": "AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "Nowsemble / 自相关噪声的多模态降水集合临近预报",
+    "file": "201_Nowsemble.md",
+    "arxiv": "2612.22169",
+    "paper_title": "Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise",
+    "code": null,
+    "category": "radar"
+  },
+  {
+    "name": "PyroSTEF / 多光谱卫星观测与环境上下文时空融合的野火蔓延预报",
+    "file": "202_PyroSTEF.md",
+    "arxiv": "2612.21543",
+    "paper_title": "PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting",
+    "code": "https://github.com/mazid-rafee/pyrostef",
+    "category": "sat"
+  },
+  {
+    "name": "GC-3DEddy / 卫星驱动的海洋中尺度涡高分辨率三维重建与预报",
+    "file": "203_GC-3DEddy.md",
+    "arxiv": "2612.19122",
+    "paper_title": "Satellite-based high-resolution 3D reconstruction and forecasting of oceanic mesoscale eddies with a large autoregressive model",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "HITStorm / 数据驱动嵌套模式预报热带气旋强度快速变化与内核演变",
+    "file": "204_HITStorm.md",
+    "arxiv": "2612.26315",
+    "paper_title": "Forecasting rapid intensity changes and inner-core evolution in tropical cyclones",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "Latent-Space Diffusion DA / 条件去噪扩散的潜空间数据同化与偏差订正",
+    "file": "205_Latent-Space Diffusion DA.md",
+    "arxiv": "2612.19106",
+    "paper_title": "Latent-Space Data Assimilation and Bias Correction via a Conditional Denoising Diffusion Probabilistic Model",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "TerraWorld / 稀疏到连续地球观测的条件生成式基础模型",
+    "file": "206_TerraWorld.md",
+    "arxiv": "2612.20684",
+    "paper_title": "TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "RingMo-World / 动态遥感感知、理解、预测与生成的世界模型框架",
+    "file": "207_RingMo-World.md",
+    "arxiv": "2612.20098",
+    "paper_title": "RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation",
+    "code": "https://github.com/AICyberTeam/RingMo-World",
+    "category": "eo"
+  },
+  {
+    "name": "RingMo-Embedding / 结构化时空表征学习的地球观测嵌入",
+    "file": "208_RingMo-Embedding.md",
+    "arxiv": "2612.25836",
+    "paper_title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "ExtremeOceanBench / 极端事件下的全球海洋预报模型基准",
+    "file": "209_ExtremeOceanBench.md",
+    "arxiv": "2612.26048",
+    "paper_title": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
+    "code": "https://github.com/ziyuejiang80/ExtremeOceanBench",
+    "category": "dataset"
+  },
+  {
+    "name": "RedTideBench / 多源赤潮周尺度预报基准",
+    "file": "210_RedTideBench.md",
+    "arxiv": "2612.19231",
+    "paper_title": "RedTideBench: How Far Beyond Persistence and Climatology Can Learned Models Go?",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "BloomField / 全湖叶绿素-a 场重建基准",
+    "file": "211_BloomField.md",
+    "arxiv": "2612.21754",
+    "paper_title": "BloomField: Benchmarking Whole-Lake Chlorophyll-a Field Reconstruction from Trusted Stations and Biased Satellites",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "EarthArena / 地球观测长时程科学任务智能体基准",
+    "file": "212_EarthArena.md",
+    "arxiv": "2612.22462",
+    "paper_title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "DIRA / 地球制图的智能体反馈循环",
+    "file": "213_DIRA.md",
+    "arxiv": "2612.19155",
+    "paper_title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+    "code": "https://github.com/microsoft/DIRA",
+    "category": "tool"
   }
 ]
