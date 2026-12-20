@@ -1702,5 +1702,117 @@
     "paper_title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
     "code": "https://github.com/microsoft/DIRA",
     "category": "tool"
+  },
+  {
+    "name": "AI 热浪预报偏差订正 / 训练数据偏差订正改善 AI 热浪预报",
+    "file": "214_AI Heatwave Bias Correction.md",
+    "arxiv": "2612.27690",
+    "paper_title": "Improving AI forecasts through bias correction: Application to heatwaves",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "洪水图降尺度地形引导实证研究",
+    "file": "215_Flood Map Downscaling Topography.md",
+    "arxiv": "2612.27768",
+    "paper_title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "地理空间基础模型业务化 / 运行就绪度框架与失效模式",
+    "file": "216_Operationalizing GeoFM.md",
+    "arxiv": "2612.28957",
+    "paper_title": "Operationalizing a Geospatial Foundation Model: Principles, Framework, Readiness Profile, Failure Modes, and Future Directions",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "DamBreakNet / 溃坝洪水过程线条件的卷积神经网络洪水制图",
+    "file": "217_DamBreakNet.md",
+    "arxiv": "2612.27671",
+    "paper_title": "DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping",
+    "code": "https://github.com/marcusnobrega-eng/DamBreakNet-releases",
+    "category": "cnn"
+  },
+  {
+    "name": "ARGO / 区域—全球联合的区域灵活天气预报",
+    "file": "218_ARGO.md",
+    "arxiv": "2612.28822",
+    "paper_title": "ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting",
+    "code": null,
+    "category": "tf"
+  },
+  {
+    "name": "SamudrACE2 / 面向 CMIP 的全球耦合气候模式仿真器",
+    "file": "219_SamudrACE2.md",
+    "arxiv": "2612.27511",
+    "paper_title": "Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "CloudWeaver / 单幅卫星图像的生成式三维云重建",
+    "file": "220_CloudWeaver.md",
+    "arxiv": "2612.29328",
+    "paper_title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "DBW-ELM / 动态自助加权极限学习机集成的月降雨预报",
+    "file": "221_DBW-ELM.md",
+    "arxiv": "2612.27266",
+    "paper_title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+    "code": null,
+    "category": "station"
+  },
+  {
+    "name": "SAEarth / 稀疏表征与大语言模型智能体解释地球嵌入",
+    "file": "222_SAEarth.md",
+    "arxiv": "2612.27330",
+    "paper_title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+    "code": "https://github.com/ruaruaxu/saearth",
+    "category": "eo"
+  },
+  {
+    "name": "TerriFi / 可局部更新的地球领地场位置编码",
+    "file": "223_TerriFi.md",
+    "arxiv": "2612.27792",
+    "paper_title": "TerriFi: Territory Fields of the Earth",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "AOM / 跨光谱与尺度的通用光学地球观测基础模型",
+    "file": "224_AOM.md",
+    "arxiv": "2612.28858",
+    "paper_title": "Towards a Universal Optical Foundation Model for Earth Observation",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "NewOrder / 地球观测基础模型的输出敏感渐进结构化剪枝",
+    "file": "225_NewOrder.md",
+    "arxiv": "2612.28965",
+    "paper_title": "Faster, lighter, better: compressed earth observation foundation models",
+    "code": "https://github.com/famous-blue-raincoat/Efficient_EOFM",
+    "category": "eo"
+  },
+  {
+    "name": "HierGeo / 地点感知的地球观测图文检索",
+    "file": "226_HierGeo.md",
+    "arxiv": "2612.29418",
+    "paper_title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "EarthDataBench / 地球科学长时程数据生产智能体基准",
+    "file": "227_EarthDataBench.md",
+    "arxiv": "2612.29183",
+    "paper_title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+    "code": null,
+    "category": "dataset"
   }
 ]
