@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-20（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-23（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -55,6 +55,11 @@
 - **Improving AI forecasts through bias correction: Application to heatwaves** — Xie et al. (2026) [[Paper](https://arxiv.org/abs/2612.27690)]
 - **What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance** — Luo et al. (2026) [[Paper](https://arxiv.org/abs/2612.27768)]
 - **Operationalizing a Geospatial Foundation Model: Principles, Framework, Readiness Profile, Failure Modes, and Future Directions** — Shinde et al. (2026) [[Paper](https://arxiv.org/abs/2612.28957)]
+- **Representational Similarity Across AI Weather Models** — Tempest et al. (2026) [[Paper](https://arxiv.org/abs/2612.30599)]
+- **An Evaluation of Hot and Dry Compound Extremes in AI Climate Models** — Dwyer et al. (2026) [[Paper](https://arxiv.org/abs/2612.31133)]
+- **Grey Swan Tropical Cyclone Risk in an AI Climate Emulator** — Zhuo et al. (2026) [[Paper](https://arxiv.org/abs/2612.31813)]
+- **A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows** — Hossain et al. (2026) [[Paper](https://arxiv.org/abs/2612.32658)]
+- **Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment** — Metzl et al. (2026) [[Paper](https://arxiv.org/abs/2612.35333)]
 
 ---
 
@@ -138,6 +143,7 @@
 - **ClimFlow / 图引导状态空间模型学习气候遥相关** (2026) [[Paper](https://arxiv.org/abs/2612.24319)] — _From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models_
 - **DeepRisk / 连接气候模式输出与资产级基础设施风险的端到端 AI 框架** (2026) [[Paper](https://arxiv.org/abs/2612.26174)] — _DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk_
 - **SamudrACE2 / 面向 CMIP 的全球耦合气候模式仿真器** (2026) [[Paper](https://arxiv.org/abs/2612.27511)] — _Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2_
+- **JCM-NN / 通过可微大气环流模式在线训练的神经网络对流模拟器** (2026) [[Paper](https://arxiv.org/abs/2612.31711)] — _JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model_
 
 ---
 
@@ -178,6 +184,8 @@
 - **Diffusion + SDA 降水 / 扩散先验结合得分数据同化的千米级逐小时降水** (2026) [[Paper](https://arxiv.org/abs/2612.14729)] — _Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data_
 - **AlphaCast / 基于扩散的概率天气预报系统** (2026) [[Paper](https://arxiv.org/abs/2612.23267)] — _AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System_
 - **AnaMorph / 类比初始化潜空间输运的跨区域概率降尺度** (2026) [[Paper](https://arxiv.org/abs/2612.23252)] — _AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains_
+- **DownViT / 基于 CRPS 的噪声注入 Vision Transformer 概率降水降尺度** (2026) [[Paper](https://arxiv.org/abs/2612.29482)] — _DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling_
+- **ALP-FINEv1.0 / 瑞士偏差订正气候预估的千米级超分辨率** (2026) [[Paper](https://arxiv.org/abs/2612.31163)] — _ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland_
 
 ---
 
@@ -212,6 +220,7 @@
 - **PyroSTEF / 多光谱卫星观测与环境上下文时空融合的野火蔓延预报** (2026) [[Paper](https://arxiv.org/abs/2612.21543)] [[Code](https://github.com/mazid-rafee/pyrostef)] — _PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting_
 - **GC-3DEddy / 卫星驱动的海洋中尺度涡高分辨率三维重建与预报** (2026) [[Paper](https://arxiv.org/abs/2612.19122)] — _Satellite-based high-resolution 3D reconstruction and forecasting of oceanic mesoscale eddies with a large autoregressive model_
 - **CloudWeaver / 单幅卫星图像的生成式三维云重建** (2026) [[Paper](https://arxiv.org/abs/2612.29328)] — _CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image_
+- **FireWatch / 基于地球观测的野火稠密时空生存预测** (2026) [[Paper](https://arxiv.org/abs/2612.31316)] — _FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires_
 
 ---
 
@@ -222,6 +231,8 @@
 - **Wind Gust Tabular FM / 表格基础模型阵风临近** (2026) [[Paper](https://arxiv.org/abs/2612.02711)] — _Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model_
 - **HIAC / 历史新息感知的网格到站点天气订正** (2026) [[Paper](https://arxiv.org/abs/2612.16952)] — _HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting_
 - **DBW-ELM / 动态自助加权极限学习机集成的月降雨预报** (2026) [[Paper](https://arxiv.org/abs/2612.27266)] — _Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis_
+- **CGP / 物理启发的欧洲站点月尺度 NO$_2$ 时空图预报** (2026) [[Paper](https://arxiv.org/abs/2612.34496)] [[Code](https://github.com/Khushwantpil/CHRONOS_GNN_PINNS_BHARATGEN)] — _CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly $NO_2$ across European Monitoring Stations_
+- **Global TFT Gap Filling / 全局时间融合 Transformer 填补风速与辐照度长缺口** (2026) [[Paper](https://arxiv.org/abs/2612.34764)] — _Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer_
 
 ---
 
@@ -260,6 +271,7 @@
 - **CCMT-WB / 水分平衡约束的上下文条件多模态 Transformer 多深度土壤湿度估计** (2026) [[Paper](https://arxiv.org/abs/2612.18136)] — _Context-Conditioned Multimodal Transformer With Water-Balance Dynamics for Multi-Depth Soil Moisture Estimation on a 10-m Grid_
 - **HITStorm / 数据驱动嵌套模式预报热带气旋强度快速变化与内核演变** (2026) [[Paper](https://arxiv.org/abs/2612.26315)] — _Forecasting rapid intensity changes and inner-core evolution in tropical cyclones_
 - **Latent-Space Diffusion DA / 条件去噪扩散的潜空间数据同化与偏差订正** (2026) [[Paper](https://arxiv.org/abs/2612.19106)] — _Latent-Space Data Assimilation and Bias Correction via a Conditional Denoising Diffusion Probabilistic Model_
+- **SALAMA-EU / 机器学习雷暴指导与对流可分辨集合价值量化** (2026) [[Paper](https://arxiv.org/abs/2612.31047)] — _Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations_
 
 ---
 
@@ -295,6 +307,7 @@
 - **AOM / 跨光谱与尺度的通用光学地球观测基础模型** (2026) [[Paper](https://arxiv.org/abs/2612.28858)] — _Towards a Universal Optical Foundation Model for Earth Observation_
 - **NewOrder / 地球观测基础模型的输出敏感渐进结构化剪枝** (2026) [[Paper](https://arxiv.org/abs/2612.28965)] [[Code](https://github.com/famous-blue-raincoat/Efficient_EOFM)] — _Faster, lighter, better: compressed earth observation foundation models_
 - **HierGeo / 地点感知的地球观测图文检索** (2026) [[Paper](https://arxiv.org/abs/2612.29418)] — _HierGeo: Place-Aware Image-Text Retrieval for Earth Observation_
+- **IGLOO / 面向地理空间基础模型的轻量图像引导分割头** (2026) [[Paper](https://arxiv.org/abs/2612.32332)] [[Code](https://github.com/giu-guarino/IGLOO)] — _What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models_
 
 ---
 
@@ -341,6 +354,8 @@
 - **Hydrostatic Adjustment & Limiters / 免训练静力调整实现多年稳定滚动** (2026) [[Paper](https://arxiv.org/abs/2611.38793)] — _Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models_
 - **CLM-JAX v3.2.46 / 可微 GPU 陆面模式** (2026) [[Paper](https://arxiv.org/abs/2611.34574)] — _CLM-JAX v3.2.46: a differentiable, GPU-accelerated land surface model numerically indistinguishable from the Community Land Model 5.0_
 - **DIRA / 地球制图的智能体反馈循环** (2026) [[Paper](https://arxiv.org/abs/2612.19155)] [[Code](https://github.com/microsoft/DIRA)] — _DIRA: An Agentic Feedback Loop for Earth Mapping_
+- **Feather v1.0 / 可复现地球系统模式评估与可追溯 AI 辅助解读框架** (2026) [[Paper](https://arxiv.org/abs/2612.33615)] [[Code](https://github.com/CliDyn/feather)] — _Feather v1.0: A light-weight modular framework for reproducible Earth system model evaluation and traceable AI-assisted interpretation applied to the EERIE ensemble_
+- **aviary / 地理空间数据机器学习推理的模块化框架** (2026) [[Paper](https://arxiv.org/abs/2612.35014)] [[Code](https://github.com/geospaitial-lab/aviary)] — _aviary: A Modular Framework for ML Inference on Geospatial Data_
 
 ---
 

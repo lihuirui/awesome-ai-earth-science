@@ -1814,5 +1814,125 @@
     "paper_title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
     "code": null,
     "category": "dataset"
+  },
+  {
+    "name": "AI 天气模型表征相似性 / 六个 AI 天气模型内部表征的校准相似性分析",
+    "file": "228_AI Weather Model Representational Similarity.md",
+    "arxiv": "2612.30599",
+    "paper_title": "Representational Similarity Across AI Weather Models",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "AI 气候模式高温干旱复合极端评估 / AIMIP 模式的复合极端评估",
+    "file": "229_Hot Dry Compound Extremes AI Climate.md",
+    "arxiv": "2612.31133",
+    "paper_title": "An Evaluation of Hot and Dry Compound Extremes in AI Climate Models",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "AI 气候仿真器中的灰天鹅热带气旋风险 / ACE2 生成替代历史评估热带气旋风险",
+    "file": "230_Grey Swan TC Risk AI Emulator.md",
+    "arxiv": "2612.31813",
+    "paper_title": "Grey Swan Tropical Cyclone Risk in an AI Climate Emulator",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "遥感量子机器学习批判性综述",
+    "file": "231_Quantum ML Remote Sensing Review.md",
+    "arxiv": "2612.32658",
+    "paper_title": "A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "LLM 智能体直接编辑网络权重能否提升雷暴临近预报技巧",
+    "file": "232_LLM Agent Weight Editing Nowcasting.md",
+    "arxiv": "2612.35333",
+    "paper_title": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "JCM-NN / 通过可微大气环流模式在线训练的神经网络对流模拟器",
+    "file": "233_JCM-NN.md",
+    "arxiv": "2612.31711",
+    "paper_title": "JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "DownViT / 基于 CRPS 的噪声注入 Vision Transformer 概率降水降尺度",
+    "file": "234_DownViT.md",
+    "arxiv": "2612.29482",
+    "paper_title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "ALP-FINEv1.0 / 瑞士偏差订正气候预估的千米级超分辨率",
+    "file": "235_ALP-FINEv1.0.md",
+    "arxiv": "2612.31163",
+    "paper_title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "FireWatch / 基于地球观测的野火稠密时空生存预测",
+    "file": "236_FireWatch.md",
+    "arxiv": "2612.31316",
+    "paper_title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "CGP / 物理启发的欧洲站点月尺度 NO2 时空图预报",
+    "file": "237_CGP.md",
+    "arxiv": "2612.34496",
+    "paper_title": "CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 across European Monitoring Stations",
+    "code": "https://github.com/Khushwantpil/CHRONOS_GNN_PINNS_BHARATGEN",
+    "category": "station"
+  },
+  {
+    "name": "Global TFT Gap Filling / 全局时间融合 Transformer 填补风速与辐照度长缺口",
+    "file": "238_Global TFT Gap Filling.md",
+    "arxiv": "2612.34764",
+    "paper_title": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
+    "code": null,
+    "category": "station"
+  },
+  {
+    "name": "SALAMA-EU / 机器学习雷暴指导与对流可分辨集合价值量化",
+    "file": "239_SALAMA-EU Thunderstorm Guidance.md",
+    "arxiv": "2612.31047",
+    "paper_title": "Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "IGLOO / 面向地理空间基础模型的轻量图像引导分割头",
+    "file": "240_IGLOO.md",
+    "arxiv": "2612.32332",
+    "paper_title": "What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models",
+    "code": "https://github.com/giu-guarino/IGLOO",
+    "category": "eo"
+  },
+  {
+    "name": "Feather v1.0 / 可复现地球系统模式评估与可追溯 AI 辅助解读框架",
+    "file": "241_Feather.md",
+    "arxiv": "2612.33615",
+    "paper_title": "Feather v1.0: A light-weight modular framework for reproducible Earth system model evaluation and traceable AI-assisted interpretation applied to the EERIE ensemble",
+    "code": "https://github.com/CliDyn/feather",
+    "category": "tool"
+  },
+  {
+    "name": "aviary / 地理空间数据机器学习推理的模块化框架",
+    "file": "242_aviary.md",
+    "arxiv": "2612.35014",
+    "paper_title": "aviary: A Modular Framework for ML Inference on Geospatial Data",
+    "code": "https://github.com/geospaitial-lab/aviary",
+    "category": "tool"
   }
 ]
