@@ -2,7 +2,7 @@
 
 > 精选 **AI for Earth Science / AI Weather & Climate** 论文、代码、数据集与工具库。仅收录可核验的 arXiv / 官方仓库链接；严禁编造标题、作者、年份或 URL。
 
-**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-23（Asia/Shanghai）
+**仓库：** [lihuirui/awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science) · **最近更新：** 2026-12-26（Asia/Shanghai）
 
 **收录原则：** 优先开源与可复现；条目格式对齐 [awesome-time-series-foundation-models](https://github.com/lihuirui/awesome-time-series-foundation-models)。
 
@@ -60,6 +60,8 @@
 - **Grey Swan Tropical Cyclone Risk in an AI Climate Emulator** — Zhuo et al. (2026) [[Paper](https://arxiv.org/abs/2612.31813)]
 - **A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows** — Hossain et al. (2026) [[Paper](https://arxiv.org/abs/2612.32658)]
 - **Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment** — Metzl et al. (2026) [[Paper](https://arxiv.org/abs/2612.35333)]
+- **Anchor Collapse: Overfit Regressors Make Generative Downscaling Overconfident** — Wu et al. (2026) [[Paper](https://arxiv.org/abs/2612.36719)]
+- **How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling** — Biswas et al. (2026) [[Paper](https://arxiv.org/abs/2612.40961)] [[Code](https://github.com/shammo-biswas/survey-noise-ceiling)]
 
 ---
 
@@ -84,6 +86,7 @@
 - **ARCNNv1**
 - **DLESyM** (2024) [[Paper](https://arxiv.org/abs/2409.16247)] — _A Deep Learning Earth System Model for Efficient Simulation of the Observed Climate_
 - **DamBreakNet / 溃坝洪水过程线条件的卷积神经网络洪水制图** (2026) [[Paper](https://arxiv.org/abs/2612.27671)] [[Code](https://github.com/marcusnobrega-eng/DamBreakNet-releases)] — _DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping_
+- **Huayu-Urban / 物理模型监督的城市内涝 CNN–Mamba 代理** (2026) [[Paper](https://arxiv.org/abs/2612.35553)] — _Sewer-agnostic AI-enabled urban flood prediction under climate change_
 
 ### Neural Operator
 
@@ -144,6 +147,9 @@
 - **DeepRisk / 连接气候模式输出与资产级基础设施风险的端到端 AI 框架** (2026) [[Paper](https://arxiv.org/abs/2612.26174)] — _DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk_
 - **SamudrACE2 / 面向 CMIP 的全球耦合气候模式仿真器** (2026) [[Paper](https://arxiv.org/abs/2612.27511)] — _Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2_
 - **JCM-NN / 通过可微大气环流模式在线训练的神经网络对流模拟器** (2026) [[Paper](https://arxiv.org/abs/2612.31711)] — _JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model_
+- **Tianxing-RHRES / 融合多尺度大气信息的 0.1° 区域高影响天气 AI 预报** (2026) [[Paper](https://arxiv.org/abs/2612.38912)] — _Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather_
+- **DAGL / 方向感知全局—局部建模的大气时间超分辨率** (2026) [[Paper](https://arxiv.org/abs/2612.36570)] — _DAGL: Direction-Aware Global-Local Modeling for Atmospheric Temporal Super-Resolution_
+- **GUST / 图引导的天气与气候基础模型持续适应** (2026) [[Paper](https://arxiv.org/abs/2612.36999)] — _GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models_
 
 ---
 
@@ -186,6 +192,8 @@
 - **AnaMorph / 类比初始化潜空间输运的跨区域概率降尺度** (2026) [[Paper](https://arxiv.org/abs/2612.23252)] — _AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains_
 - **DownViT / 基于 CRPS 的噪声注入 Vision Transformer 概率降水降尺度** (2026) [[Paper](https://arxiv.org/abs/2612.29482)] — _DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling_
 - **ALP-FINEv1.0 / 瑞士偏差订正气候预估的千米级超分辨率** (2026) [[Paper](https://arxiv.org/abs/2612.31163)] — _ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland_
+- **Nilas / 数据驱动天气集合驱动的生成式海冰预报** (2026) [[Paper](https://arxiv.org/abs/2612.37961)] — _Generative sea ice forecasting with data-driven weather ensembles_
+- **Uncertainty-aware AQ Downscaling / 不确定性感知深度学习的空气质量浓度降尺度** (2026) [[Paper](https://arxiv.org/abs/2612.36653)] — _Uncertainty-aware deep learning for downscaling air quality concentrations_
 
 ---
 
@@ -199,6 +207,8 @@
 - **DistillCast / 自蒸馏在线偏好优化降水临近** (2026) [[Paper](https://arxiv.org/abs/2612.05292)] — _DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting_
 - **IMALCast / 强度感知多模态对齐强降水临近预报** (2026) [[Paper](https://arxiv.org/abs/2612.10714)] — _IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting_
 - **Nowsemble / 自相关噪声的多模态降水集合临近预报** (2026) [[Paper](https://arxiv.org/abs/2612.22169)] — _Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise_
+- **SGDG-MRE / 卫星引导的双粒度雷达专家混合多模态降水临近预报** (2026) [[Paper](https://arxiv.org/abs/2612.40933)] — _SGDG-MRE: Satellite-Guided Dual-Granularity Mixture of Radar Experts for Multi-Modal Precipitation Nowcasting_
+- **Product Error Networks / 美国本土雷达降水误差的概率偏差订正** (2026) [[Paper](https://arxiv.org/abs/2612.40160)] — _Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS_
 
 ---
 
@@ -221,6 +231,11 @@
 - **GC-3DEddy / 卫星驱动的海洋中尺度涡高分辨率三维重建与预报** (2026) [[Paper](https://arxiv.org/abs/2612.19122)] — _Satellite-based high-resolution 3D reconstruction and forecasting of oceanic mesoscale eddies with a large autoregressive model_
 - **CloudWeaver / 单幅卫星图像的生成式三维云重建** (2026) [[Paper](https://arxiv.org/abs/2612.29328)] — _CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image_
 - **FireWatch / 基于地球观测的野火稠密时空生存预测** (2026) [[Paper](https://arxiv.org/abs/2612.31316)] — _FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires_
+- **Within-Day Wildfire Ignition / 预报驱动的野火点燃风险日内演变与强度框架** (2026) [[Paper](https://arxiv.org/abs/2612.36067)] — _Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework_
+- **Mamba-oil / 物理先验的紧凑状态空间网络 SAR 溢油分割** (2026) [[Paper](https://arxiv.org/abs/2612.41051)] — _Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery_
+- **Glacier Facies U-Net / 自定义损失 U-Net 的 SAR 冰川相分割** (2026) [[Paper](https://arxiv.org/abs/2612.41081)] — _SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation_
+- **InstructCD / 统一指令跟随的遥感变化检测** (2026) [[Paper](https://arxiv.org/abs/2612.40454)] — _InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection_
+- **TRACE / 零调参开放词汇遥感变化检测的自适应多轨验证** (2026) [[Paper](https://arxiv.org/abs/2612.36376)] — _TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection_
 
 ---
 
@@ -272,6 +287,7 @@
 - **HITStorm / 数据驱动嵌套模式预报热带气旋强度快速变化与内核演变** (2026) [[Paper](https://arxiv.org/abs/2612.26315)] — _Forecasting rapid intensity changes and inner-core evolution in tropical cyclones_
 - **Latent-Space Diffusion DA / 条件去噪扩散的潜空间数据同化与偏差订正** (2026) [[Paper](https://arxiv.org/abs/2612.19106)] — _Latent-Space Data Assimilation and Bias Correction via a Conditional Denoising Diffusion Probabilistic Model_
 - **SALAMA-EU / 机器学习雷暴指导与对流可分辨集合价值量化** (2026) [[Paper](https://arxiv.org/abs/2612.31047)] — _Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations_
+- **Diffusion DA / 扩散生成模式加速大气资料同化的背景误差协方差估计** (2026) [[Paper](https://arxiv.org/abs/2612.38227)] — _Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation_
 
 ---
 
@@ -308,6 +324,8 @@
 - **NewOrder / 地球观测基础模型的输出敏感渐进结构化剪枝** (2026) [[Paper](https://arxiv.org/abs/2612.28965)] [[Code](https://github.com/famous-blue-raincoat/Efficient_EOFM)] — _Faster, lighter, better: compressed earth observation foundation models_
 - **HierGeo / 地点感知的地球观测图文检索** (2026) [[Paper](https://arxiv.org/abs/2612.29418)] — _HierGeo: Place-Aware Image-Text Retrieval for Earth Observation_
 - **IGLOO / 面向地理空间基础模型的轻量图像引导分割头** (2026) [[Paper](https://arxiv.org/abs/2612.32332)] [[Code](https://github.com/giu-guarino/IGLOO)] — _What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models_
+- **Mixture of Earths / 按下游任务选择层以融合地理空间基础模型** (2026) [[Paper](https://arxiv.org/abs/2612.41252)] — _Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models_
+- **OcMAE / 面向海洋生物地球化学预测的掩码自编码器** (2026) [[Paper](https://arxiv.org/abs/2612.39547)] — _OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction_
 
 ---
 
@@ -335,6 +353,11 @@
 - **BloomField** — 结合可信稀疏站点与有偏卫星产品的全湖叶绿素-a（chlorophyll-a）场重建基准 [[Paper](https://arxiv.org/abs/2612.21754)]
 - **EarthArena** — 基于 36 篇同行评审论文构建 129 个可执行任务，评测智能体在真实长时程地球观测科学任务中的表现 [[Paper](https://arxiv.org/abs/2612.22462)]
 - **EarthDataBench** — 40 个由论文导出的可执行长时程任务，覆盖 7 个地球科学主题，评测大语言模型智能体能否产出达到专家参考质量的地球科学数据产品 [[Paper](https://arxiv.org/abs/2612.29183)]
+- **ARVA** — 评估地球观测基础模型在农业部署中的地理稳健性，按源区标签、混合标签与目标区标签三种情形比较探针 [[Paper](https://arxiv.org/abs/2612.35743)] [[Code](https://github.com/akshithio/arva)]
+- **EO MLLM Merging Benchmark** — 多模态大语言模型合并用于综合地球观测的基准 [[Paper](https://arxiv.org/abs/2612.36568)]
+- **GEOID-Land** — 泛欧洲季节稳健土地覆盖制图数据集与基准 [[Paper](https://arxiv.org/abs/2612.38809)]
+- **VegBench** — 用专家野外调查评估地理空间模型的生态分辨率，从粗类到细植被类型 [[Paper](https://arxiv.org/abs/2612.40122)]
+- **OpenMapTrust** — 用地观测证据核验开放矢量地图主张的基准 [[Paper](https://arxiv.org/abs/2612.40468)]
 
 ---
 
@@ -356,6 +379,8 @@
 - **DIRA / 地球制图的智能体反馈循环** (2026) [[Paper](https://arxiv.org/abs/2612.19155)] [[Code](https://github.com/microsoft/DIRA)] — _DIRA: An Agentic Feedback Loop for Earth Mapping_
 - **Feather v1.0 / 可复现地球系统模式评估与可追溯 AI 辅助解读框架** (2026) [[Paper](https://arxiv.org/abs/2612.33615)] [[Code](https://github.com/CliDyn/feather)] — _Feather v1.0: A light-weight modular framework for reproducible Earth system model evaluation and traceable AI-assisted interpretation applied to the EERIE ensemble_
 - **aviary / 地理空间数据机器学习推理的模块化框架** (2026) [[Paper](https://arxiv.org/abs/2612.35014)] [[Code](https://github.com/geospaitial-lab/aviary)] — _aviary: A Modular Framework for ML Inference on Geospatial Data_
+- **GeoTENET / 区分计划错误与执行错误的地理空间智能体推理** (2026) [[Paper](https://arxiv.org/abs/2612.39907)] — _GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning_
+- **REGISTRAR / 智能体时代的多模态遥感图像配准** (2026) [[Paper](https://arxiv.org/abs/2612.40364)] — _REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era_
 
 ---
 

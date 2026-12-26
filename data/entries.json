@@ -1934,5 +1934,205 @@
     "paper_title": "aviary: A Modular Framework for ML Inference on Geospatial Data",
     "code": "https://github.com/geospaitial-lab/aviary",
     "category": "tool"
+  },
+  {
+    "name": "生成式降尺度锚点坍缩 / 过拟合回归器使生成式降尺度过度自信",
+    "file": "243_Anchor Collapse.md",
+    "arxiv": "2612.36719",
+    "paper_title": "Anchor Collapse: Overfit Regressors Make Generative Downscaling Overconfident",
+    "code": null,
+    "category": "survey"
+  },
+  {
+    "name": "卫星贫困制图的时间差距中有多少是调查噪声 / 标签噪声上限的测量",
+    "file": "244_Satellite Poverty Survey Noise.md",
+    "arxiv": "2612.40961",
+    "paper_title": "How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling",
+    "code": "https://github.com/shammo-biswas/survey-noise-ceiling",
+    "category": "survey"
+  },
+  {
+    "name": "Huayu-Urban / 物理模型监督的城市内涝 CNN–Mamba 代理",
+    "file": "245_Huayu-Urban.md",
+    "arxiv": "2612.35553",
+    "paper_title": "Sewer-agnostic AI-enabled urban flood prediction under climate change",
+    "code": null,
+    "category": "cnn"
+  },
+  {
+    "name": "Tianxing-RHRES / 融合多尺度大气信息的 0.1° 区域高影响天气 AI 预报",
+    "file": "246_Tianxing-RHRES.md",
+    "arxiv": "2612.38912",
+    "paper_title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "DAGL / 方向感知全局—局部建模的大气时间超分辨率",
+    "file": "247_DAGL.md",
+    "arxiv": "2612.36570",
+    "paper_title": "DAGL: Direction-Aware Global-Local Modeling for Atmospheric Temporal Super-Resolution",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "GUST / 图引导的天气与气候基础模型持续适应",
+    "file": "248_GUST.md",
+    "arxiv": "2612.36999",
+    "paper_title": "GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models",
+    "code": null,
+    "category": "other"
+  },
+  {
+    "name": "Nilas / 数据驱动天气集合驱动的生成式海冰预报",
+    "file": "249_Nilas.md",
+    "arxiv": "2612.37961",
+    "paper_title": "Generative sea ice forecasting with data-driven weather ensembles",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "Uncertainty-aware AQ Downscaling / 不确定性感知深度学习的空气质量浓度降尺度",
+    "file": "250_Uncertainty-aware AQ Downscaling.md",
+    "arxiv": "2612.36653",
+    "paper_title": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+    "code": null,
+    "category": "prob"
+  },
+  {
+    "name": "SGDG-MRE / 卫星引导的双粒度雷达专家混合多模态降水临近预报",
+    "file": "251_SGDG-MRE.md",
+    "arxiv": "2612.40933",
+    "paper_title": "SGDG-MRE: Satellite-Guided Dual-Granularity Mixture of Radar Experts for Multi-Modal Precipitation Nowcasting",
+    "code": null,
+    "category": "radar"
+  },
+  {
+    "name": "Product Error Networks / 美国本土雷达降水误差的概率偏差订正",
+    "file": "252_Product Error Networks.md",
+    "arxiv": "2612.40160",
+    "paper_title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+    "code": null,
+    "category": "radar"
+  },
+  {
+    "name": "Within-Day Wildfire Ignition / 预报驱动的野火点燃风险日内演变与强度框架",
+    "file": "253_Within-Day Wildfire Ignition.md",
+    "arxiv": "2612.36067",
+    "paper_title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "Mamba-oil / 物理先验的紧凑状态空间网络 SAR 溢油分割",
+    "file": "254_Mamba-oil.md",
+    "arxiv": "2612.41051",
+    "paper_title": "Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "Glacier Facies U-Net / 自定义损失 U-Net 的 SAR 冰川相分割",
+    "file": "255_Glacier Facies U-Net.md",
+    "arxiv": "2612.41081",
+    "paper_title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "InstructCD / 统一指令跟随的遥感变化检测",
+    "file": "256_InstructCD.md",
+    "arxiv": "2612.40454",
+    "paper_title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "TRACE / 零调参开放词汇遥感变化检测的自适应多轨验证",
+    "file": "257_TRACE.md",
+    "arxiv": "2612.36376",
+    "paper_title": "TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection",
+    "code": null,
+    "category": "sat"
+  },
+  {
+    "name": "Diffusion DA / 扩散生成模式加速大气资料同化的背景误差协方差估计",
+    "file": "258_Diffusion DA.md",
+    "arxiv": "2612.38227",
+    "paper_title": "Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation",
+    "code": null,
+    "category": "multi"
+  },
+  {
+    "name": "Mixture of Earths / 按下游任务选择层以融合地理空间基础模型",
+    "file": "259_Mixture of Earths.md",
+    "arxiv": "2612.41252",
+    "paper_title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "OcMAE / 面向海洋生物地球化学预测的掩码自编码器",
+    "file": "260_OcMAE.md",
+    "arxiv": "2612.39547",
+    "paper_title": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+    "code": null,
+    "category": "eo"
+  },
+  {
+    "name": "ARVA / 地球观测基础模型农业部署的地理稳健性评估",
+    "file": "261_ARVA.md",
+    "arxiv": "2612.35743",
+    "paper_title": "ARVA: Evaluating Geographic Robustness in Earth-Observation Foundation Models for Agricultural Deployment",
+    "code": "https://github.com/akshithio/arva",
+    "category": "dataset"
+  },
+  {
+    "name": "EO MLLM Merging Benchmark / 遥感多模态大模型合并基准",
+    "file": "262_EO MLLM Merging Benchmark.md",
+    "arxiv": "2612.36568",
+    "paper_title": "Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "GEOID-Land / 泛欧洲季节稳健土地覆盖制图数据集与基准",
+    "file": "263_GEOID-Land.md",
+    "arxiv": "2612.38809",
+    "paper_title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "VegBench / 专家野外调查评估地理空间模型生态分辨率",
+    "file": "264_VegBench.md",
+    "arxiv": "2612.40122",
+    "paper_title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "OpenMapTrust / 用地观测证据核验开放矢量地图",
+    "file": "265_OpenMapTrust.md",
+    "arxiv": "2612.40468",
+    "paper_title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
+    "code": null,
+    "category": "dataset"
+  },
+  {
+    "name": "GeoTENET / 区分计划错误与执行错误的地理空间智能体推理",
+    "file": "266_GeoTENET.md",
+    "arxiv": "2612.39907",
+    "paper_title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+    "code": null,
+    "category": "tool"
+  },
+  {
+    "name": "REGISTRAR / 智能体时代的多模态遥感图像配准",
+    "file": "267_REGISTRAR.md",
+    "arxiv": "2612.40364",
+    "paper_title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
+    "code": null,
+    "category": "tool"
   }
 ]
